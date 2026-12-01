@@ -2,7 +2,7 @@
 
 KeePass is a password manager ecosystem built around encrypted local database files. This list curates clients, libraries, plugins, tools, security research, and documentation for KeePass-compatible projects.
 
-Projects are listed for discovery, not as security endorsements. Import and export utilities may produce unencrypted files; handle them with care. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md). See the [official plugin catalog reconciliation](./doc/official-plugin-review.md) for additional entries under review.
+Projects are listed for discovery, not as security endorsements. Import and export utilities may produce unencrypted files; handle them with care. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md). Research records: [official plugin reconciliation](./doc/official-plugin-review.md), [GitHub topic review](./doc/github-topic-review.md), and [related topics](./doc/related-topic-review.md).
 
 ## Contents
 
@@ -63,7 +63,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [MacPass](https://macpass.app/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/))
 - [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium))
 - [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox))
-- [KyPass Companion](http://www.kyuran.be/software/kypass4mac/) - Closed-source native KeePass-compatible client for macOS database formats 1 and 2.
+- [KyPass Companion](http://www.kyuran.be/software/kypass4mac/) - Historical closed-source native KeePass-compatible client for macOS; original page unavailable during link review.
 - [KeeForge](https://github.com/KeeForge/KeeForge) - Open-source KeePass-compatible client for iPhone, iPad, and Mac.
 - [Latchkee](https://github.com/ram-govi/latchkee) - Sandboxed macOS viewer for KDBX 4 with Touch ID unlocking.
 - [Kept](https://github.com/rbxrootx/kept) - Read-only native macOS viewer with TOTP and live reload.
@@ -75,7 +75,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [Bypass Web](https://github.com/yaroshevych/bypass/tree/main/web) - Offline browser-based KeePass client distributed as a standalone HTML file, with KDBX 3.x and 4.x support.
 - [KeeWeb](https://github.com/keeweb/keeweb) - Free cross-platform password manager compatible with KeePass.
 - [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust rewrite of keepass4web.
-- [BrowsePass](https://bitbucket.org/namn/browsepass/overview) - Web application for reading KDBX files.
+- [BrowsePass](https://bitbucket.org/namn/browsepass/src) - Web application for reading KDBX files.
 - [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
 - [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
 - [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
@@ -86,9 +86,9 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 
 ### iOS Clients
 
-- [Strongbox](https://apps.apple.com/app/strongbox-keepass-pwsafe/id897283731) - Source-available commercial password manager for iOS with a free tier.
+- [Strongbox](https://apps.apple.com/app/strongbox-password-manager/id897283731) - Source-available commercial password manager for iOS with a free tier.
 - [KeePassium](https://apps.apple.com/app/keepassium-keepass-passwords/id1435127111) - Open-source commercial password manager for iOS with a free tier.
-- [KyPass 4](http://www.kyuran.be/software/kypass/) - Closed-source password manager for iPhone and iPad.
+- [KyPass 4](https://kyuran.be/software/kypass/) - Closed-source password manager for iPhone and iPad.
 - [KeePass Touch](https://apps.apple.com/ru/app/keepass-touch/id966759076) - KeePass-compatible password manager for iPhone and iPad.
 - [OneKeePass](https://github.com/OneKeePass/mobile) - KeePass-compatible mobile password manager for iOS and Android.
 - [SwiftFastPass](https://github.com/HuChengzhen/SwiftFastPass) - Native iOS password manager using KeePassKit for KDBX support.
@@ -102,7 +102,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePassDX](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) - KeePass password manager for Android. ([source](https://github.com/Kunzisoft/KeePassDX))
 - [TinyKeePass](https://github.com/sorz/TinyKeePass) - Simple read-only KeePass Android app written in Java and Kotlin.
 - [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault))
-- [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission. ([website](https://kashpass.onekash.org))
+- [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission.
 - [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed on Google Play and the official downloads page; public source repository not verified.
 - [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
 - [Vault](https://github.com/arsvechkarev/Vault) - Android password manager based on the KDBX format.
@@ -131,7 +131,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 
 - [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
 - [Bypass](https://github.com/yaroshevych/bypass) - Modern terminal secrets manager for KeePass KDBX 3.x and 4.x vaults on Linux and macOS.
-- [kpcli](http://kpcli.sourceforge.net/) - Command-line interface for KeePass 1.x and 2.x database files.
+- [kpcli](https://kpcli.sourceforge.io/) - Command-line interface for KeePass 1.x and 2.x database files.
 - [KeePassTouch](https://github.com/DannyGB/KeePassTouch) - Ubuntu Touch version of KeePass.
 - [passhole](https://github.com/Evidlo/passhole) - Command-line password manager inspired by pass.
 - [keepmenu](https://github.com/firecat53/keepmenu) - Dmenu, Rofi, and Wofi-style frontend for auto-type and managing KeePass databases.
@@ -372,7 +372,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [Multi Cert Key Provider](https://creativeit.eu/en/our-software/keepass-plugins/multi-cert-keyprovider-plugin/) - X.509 certificate-based database key provider for multiple users.
 - [RSA Cert Key Provider](https://creativeit.eu/en/our-software/keepass-plugins/rsa-cert-keyprovider-plugin/) - RSA certificate-based key provider.
 - [KeyManager](https://github.com/sbidy/KeePass-KeyManager) - Manages X.509 certificates for a shared database.
-- [KeePerso](https://www.buergerservice.org/aktuell/20210222keeperso/) - German electronic identity card integration.
+- [KeePerso](https://keepass.info/plugins.html#keeperso) - German electronic identity card integration (official catalog; upstream website unavailable during link review).
 - [KeePassKeyServer](https://github.com/pletexier/KeePassKeyServer) - Remote database key provider; evaluate service dependency and trust.
 - [Twofish Cipher](https://gogogadgetscott.info/keepass/twofishcipher/) - Alternative Twofish cipher; consider compatibility with other clients.
 - [Seclave Plugin](https://github.com/seclave/seclave_keepassplugin) - Exports entries to Seclave password manager hardware.
@@ -414,7 +414,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 
 ## Tools
 
-- [pass import](https://github.com/roddhjav/pass-import) - Extension for pass that imports data from existing password managers.
+- [pass import](https://github.com/pass-extension/pass-import) - Extension for pass that imports data from existing password managers.
 - [KeePass2 to KeePassX Converter](https://github.com/dvorka/keepass2-to-keepassx) - Java tool for converting KeePass 2 databases to KeePassX databases.
 - [enpass-to-keepass](https://github.com/jsphpl/enpass-to-keepass) - Tool for converting Enpass CSV exports for import into KeePass databases with KeePassXC.
 - [ulauncher-keepassxc](https://github.com/pbkhrv/ulauncher-keepassxc) - Ulauncher extension for quickly searching a KeePassXC database.
