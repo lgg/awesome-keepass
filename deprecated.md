@@ -24,6 +24,8 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [WinPass](https://github.com/gkardava/WinPass) - Archived unofficial KeePass 2 desktop client.
 - [KeePassC](https://github.com/raymontag/keepassc) - Historical curses-based KeePass 1.x and KeePassX client.
 - [KeepassTransfer](https://github.com/Skycoder42/KeepassTransfer) - Archived browser integration utilities.
+- [KeePassDX-diceware](https://github.com/patarapolw/KeePassDX-diceware) - Historical KeePassDX fork with Diceware generation.
+- [simple-keepass-viewer](https://github.com/mschorsch/simple-keepass-viewer) - Historical browser-based KDBX viewer.
 
 ## API Libraries
 
@@ -71,6 +73,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [Würfelware](https://github.com/heinrich-ulbricht/wuerfelware-passphrases-for-keepass) - Archived passphrase generator.
 - [TAN Placeholder](https://keepass.info/plugins.html#tanplh) - Historical placeholder extension; author website not independently verified.
 - [TCATO Placeholder](https://keepass.info/plugins.html#tcatoplh) - Historical extension for toggling two-channel Auto-Type obfuscation; author website not independently verified.
+- [KeePass2-TrayTOTP](https://github.com/craigtp/KeePass2-TrayTOTP) - Historical fork of Tray TOTP; see the current KeeTrayTOTP project.
 
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
@@ -80,3 +83,6 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassPluginsSourceCode](https://github.com/jmevel/KeePassPluginsSourceCode) - Archived plugin source extraction tool.
 - [kdbxpasswordpwned](https://github.com/fopina/kdbxpasswordpwned) - Archived password breach checking utility.
 - [python-keepassx](https://github.com/jamesls/python-keepassx) - Historical command-line client for KeePassX.
+- [KeePass cloud keys](https://github.com/Luzifer/cloudkeys-go) - Archived cloud key utility.
+- [keepass-fidelity (original)](https://github.com/choelzl/keepass-fidelity) - Archived predecessor of the Helcel project.
+- [KeePass-IconFetch](https://github.com/tzii/KeePass-IconFetch) - Archived icon fetcher; see KeeFetch.
