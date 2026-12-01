@@ -77,21 +77,20 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [MacPass](https://macpass.app/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/))
 - [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium))
 - [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox))
-- [KyPass Companion](https://apps.apple.com/us/app/kypass/id555293879) - Closed-source macOS KeePass client.
+- [KyPass Companion](https://www.kyuran.be/software/kypass4mac/) - Closed-source macOS KeePass client.
 - [KeeForge](https://github.com/KeeForge/KeeForge) - Native iPhone, iPad and Mac client (public beta; KDBX 3.1 read-only, KDBX 4 read/write).
 - [Latchkee](https://github.com/ram-govi/latchkee) - Sandboxed macOS viewer for KDBX 4 with Touch ID unlocking.
 - [Kept](https://github.com/rbxrootx/kept) - Read-only native macOS viewer with TOTP and live reload.
-- [Hush](https://github.com/daviidltp/hush) - Beta native SwiftUI KDBX client; upstream notes no external security audit.
-- [HUSH](https://github.com/AntonioScirica/HUSH) - Independent macOS and iPhone client using a Swift KDBX 4 core.
+- [Hush (daviidltp)](https://github.com/daviidltp/hush) - Beta native SwiftUI KDBX client; upstream notes no external security audit.
+- [HUSH (AntonioScirica)](https://github.com/AntonioScirica/HUSH) - Independent macOS and iPhone client using a Swift KDBX 4 core.
 
 ### Web Clients
 
 - [Bypass Web](https://github.com/yaroshevych/bypass/tree/main/web) - Offline browser-based KeePass client distributed as a standalone HTML file, with KDBX 3.x and 4.x support.
-- [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust rewrite of keepass4web.
 - [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
 - [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
 - [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
-- [KeePass Web](https://github.com/keepass-web/source-application) - Browser-based KDBX client designed to operate locally.
+- [KeePass Web](https://github.com/keepass-web/source-application) - Local browser-based KDBX client with its own cryptographic implementation.
 - [KeePassPHP UI](https://github.com/shkdee/KeePassPHP-UI) - Browser frontend for KeePassPHP; compatibility with current releases not verified.
 - [Keenext](https://github.com/keenext/keenext) - Early-stage Nextcloud extension for opening and editing KDBX databases in the browser.
 - [Tresor](https://github.com/techflow-it/tresor) - Single-file browser client implementing KDBX 3.1 and 4; independent cryptographic implementation not audited.
@@ -447,7 +446,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePassDiff 2](https://github.com/tomlin7/keepassdiff2) - Desktop utility for comparing and merging KDBX databases. ([original version](https://github.com/tomlin7/KeePassDiff))
 - [go-keepass-diff](https://github.com/hoelzro/go-keepass-diff) - Go utility for comparing KeePass databases.
 - [KDBX Diff Analyzer](https://github.com/smolkapps/kdbx-diff) - Self-hosted web utility for comparing and merging KDBX databases; use only a trusted local instance.
-- [keepassxcfilter](https://github.com/johndoe31415/keepassxcfilter) - Filters KeePassXC database entries by tags.
 
 ### Backup and File Synchronization
 
@@ -508,6 +506,8 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [buttercup-to-keepassxc](https://github.com/kevinoliveira/buttercup-to-keepassxc) - Converts Buttercup exports to KeePassXC-compatible CSV.
 - [KPM2CSV](https://github.com/Th3Shadowbroker/KPM2CSV) - Converts Kaspersky Password Manager exports into CSV.
 - [KeePassToKaspersky](https://github.com/hyuse98/KeePassToKaspersky) - Converts KeePassXC CSV exports to the Kaspersky Password Manager format.
+- [CodeWallet 6 Konverter](https://keepass.info/plugins.html#cw6tocsv) - Converts CodeWallet 6 exports with support for group mapping.
+- [eWallet Data Liberator](https://keepass.info/plugins.html#ewalletdatalib) - Migration utility for eWallet data.
 
 ### Launchers and Desktop Integration
 
@@ -583,6 +583,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeeWeb on YunoHost](https://github.com/YunoHost-Apps/keeweb_ynh) - YunoHost package for KeeWeb.
 - [KeePassXC Flathub](https://github.com/flathub/org.keepassxc.KeePassXC) - Flatpak packaging for KeePassXC.
 - [Docker KeePassXC](https://github.com/linuxserver/docker-keepassxc) - Container image with a browser-accessible KeePassXC desktop.
+- [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust web server for accessing KeePass databases; review deployment trust before use.
 
 ### Other Utilities
 
@@ -596,8 +597,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [andcli](https://github.com/tjblackheart/andcli) - Terminal 2FA authenticator supporting KDBX vaults.
 - [KeeLink](https://github.com/andreacioni/KeeLink) - Keepass2Android QR-based integration with an optional self-hosted web service.
 - [HIBPBloomFilter](https://github.com/mihaifm/HIBPBloomFilter) - Prebuilt Bloom-filter data for the HIBP Offline Check plugin.
-- [CodeWallet 6 Konverter](https://keepass.info/plugins.html#cw6tocsv) - Converts CodeWallet 6 exports with support for group mapping.
-- [eWallet Data Liberator](https://keepass.info/plugins.html#ewalletdatalib) - Migration utility for eWallet data.
+- [keepassxcfilter](https://github.com/johndoe31415/keepassxcfilter) - Filters KeePassXC database entries by tags.
 
 ## Security
 
