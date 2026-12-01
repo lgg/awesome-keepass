@@ -2,7 +2,7 @@
 
 KeePass is a password manager ecosystem built around encrypted local database files. This list curates clients, libraries, plugins, tools, security research, and documentation for KeePass-compatible projects.
 
-Projects are listed for discovery, not as security endorsements. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md).
+Projects are listed for discovery, not as security endorsements. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md). See the [official plugin catalog reconciliation](./doc/official-plugin-review.md) for additional entries under review.
 
 ## Contents
 
@@ -240,7 +240,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [GroupColumn](https://github.com/jnash67/KeePassGroupColumn) - Adds a group column to the entry list.
 - [ExtendSelection](https://github.com/georgoswonkos/ExtendSelectionPlugin) - Extends text selection to whole words.
 - [KeeResize](https://keepass.info/extensions/v2/keeresize/) - Makes additional KeePass dialogs resizable.
-- [AutoTypeSearch](https://sourceforge.net/p/autotypesearch/src/ci/main/tree/) - Searches entries for global Auto-Type.
+- [AutoTypeSearch](https://sourceforge.net/projects/autotypesearch/) - Searches entries for global Auto-Type.
 - [HotKeyEnabler](https://sourceforge.net/projects/hotkeyenabler/) - Configures entry-specific Auto-Type hotkeys.
 - [SftpSync](https://sourceforge.net/projects/keepass-sftp-sync/) - SFTP and SCP database access.
 - [TwoFactorQRCodeReader](https://sourceforge.net/projects/twofactorqrcodereader/) - Imports OTP parameters from QR codes.
@@ -254,6 +254,20 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [DataBaseBackup](https://keepass.info/plugins.html#databasebackup) - Plugin for database backups; does not use the KeePass I/O infrastructure.
 - [KeePassSort](https://github.com/iGemini/KeePassSort) - Sorts entries in the database itself.
 - [HaveIBeenPwnedKeePassPlugin](https://github.com/kapsiR/HaveIBeenPwnedKeePassPlugin) - Checks passwords against the Have I Been Pwned service.
+- [EditEntryGroup](https://sourceforge.net/projects/editentrygroup/) - Adds a group selector to the entry editor.
+- [Password Counter](https://sourceforge.net/projects/keepasspasswordcounter/) - Identifies entries sharing a password.
+- [KeePassAutoUnlock](https://github.com/jeremy-bourgin/KeePassAutoUnlock) - Optional database opening at startup using Windows account protection; review the security implications.
+- [KeeSAPLogon](https://github.com/sb-sap/keesaplogon) - SAP logon integration; current compatibility not verified.
+- [SentenceToPassword](https://github.com/topaz1008/SentenceToPassword) - Generates a password from a memorable sentence.
+- [ToggleableTCATO](https://github.com/CarrieForle/ToggleableTCATOKeePass) - Toggles two-channel Auto-Type obfuscation.
+- [Token Engine Key Provider](https://github.com/digitronicnet/keepass-tokenengine-plugin) - Database key provider for digitronic Token Engine.
+- [Favicon Downloader](https://github.com/luckyrat/KeePass-Favicon-Downloader) - Downloads icons for website entries.
+- [KeePassHIBP](https://github.com/JanisEst/KeePassHIBP) - Password breach checker integrated into entry and master-key dialogs; verify privacy behavior before use.
+- [MSDN/TechNet Key Importer](https://github.com/svickn/microsoft-key-importer-plugin) - Imports Microsoft license key export XML files.
+- [Vault3Importer](https://sourceforge.net/projects/kpvault3importer/) - Imports Vault3 XML data.
+- [KPSourceForgeUpdateChecker](https://sourceforge.net/projects/kpsfupdatechecker/) - Update-checking integration for KeePass plugins hosted on SourceForge.
+- [KeePass KdbpFile format](https://sourceforge.net/projects/kdbpfile/) - Imports and exports the KDBP file format.
+- [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Synchronization with alternative database formats.
 
 ## Tools
 
