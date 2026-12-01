@@ -21,6 +21,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [Passafari](https://github.com/mmichaa/passafari.safariextension) - Archived Safari integration using KeePassHTTP.
 - [KeePassHTTP Connector](https://github.com/smorks/keepasshttp-connector) - Deprecated browser extension for KeePassHTTP.
 - [KeePass Touch (archived repository)](https://github.com/Jellyfrog/KeePass-Touch) - Archived client source repository; this does not establish the status of the App Store app.
+- [WinPass](https://github.com/gkardava/WinPass) - Archived unofficial KeePass 2 desktop client.
 
 ## API Libraries
 
@@ -34,6 +35,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeeShare](https://github.com/hicknhack-software/KeeShare) - Archived KeePass password-sharing plugin.
 
 - [PartialKeePassDatabaseExport](https://github.com/heinrich-ulbricht/partial-keepass-database-export) - Archived plugin for exporting tagged entries to a separate database.
+- [AutoTypeCustomFieldPicker](https://github.com/berrnd/KeePassAutoTypeCustomFieldPicker) - Archived plugin; KeePass 2.35 and later provide equivalent PICKFIELD functionality.
 
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
