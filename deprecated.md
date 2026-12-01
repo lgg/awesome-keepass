@@ -7,7 +7,6 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassX](https://github.com/keepassx/keepassx) - Unmaintained predecessor of KeePassXC.
 - [keepass4web](https://github.com/lixmal/keepass4web/) - Web frontend for serving KeePass database entries. Deprecated.
 - [MiniKeePass](https://github.com/MiniKeePass/MiniKeePass) - Discontinued KeePass client for iOS.
-- [Tusk](https://github.com/subdavis/Tusk) - Discontinued KeePass-compatible browser extension for filling passwords; repository is not currently marked archived.
 - [KeepShare](https://github.com/pfn/keepshare) - Historical Android KeePass client; repository last updated in 2017.
 - [PassDrop 2](https://apps.apple.com/us/app/passdrop-2/id1206056096) - Legacy KeePass 1.x client with Dropbox synchronization; last App Store update in 2017.
 - [KeePassPPC and KeePassSD](https://keepasssd.sourceforge.net/) - Historical ports for Pocket PC and Windows Mobile devices.
