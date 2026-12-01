@@ -74,7 +74,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [TinyKeePass](https://github.com/sorz/TinyKeePass) - Simple read-only KeePass Android app written in Java and Kotlin.
 - [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault))
 - [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission. ([website](https://kashpass.onekash.org))
-- [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed in the official downloads catalog; source repository not verified.
+- [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed on Google Play and the official downloads page; public source repository not verified.
 - [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
 
 ### Browser Extensions
@@ -87,6 +87,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC, also known as KeePassHelper.
 - [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
 - [KeeForm](https://keeform.github.io/pages/) - Browser form-filling integration via KeePass URL overrides.
+- [URL in Title Bar](https://github.com/erichgoldman/add-url-to-window-title) - Browser extension adding the current URL to window titles for Auto-Type matching.
 
 ### Other Clients
 
@@ -268,6 +269,24 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KPSourceForgeUpdateChecker](https://sourceforge.net/projects/kpsfupdatechecker/) - Update-checking integration for KeePass plugins hosted on SourceForge.
 - [KeePass KdbpFile format](https://sourceforge.net/projects/kdbpfile/) - Imports and exports the KDBP file format.
 - [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Synchronization with alternative database formats.
+- [KPFieldsAdminConsole](https://sourceforge.net/projects/kpfieldsadminconsole/) - Statistics and bulk editing of entry fields.
+- [KeePassVeraCryptMount](https://github.com/F2NA50OC1/KeePassVeraCryptMount) - VeraCrypt volume mounting integration.
+- [KeeModifiedBy](https://keepass.info/plugins.html#:~:text=KeeModifiedBy) - Records the operating system account and computer that edited an entry. (Official catalog; current compatibility not independently verified.)
+- [On-Screen Keyboard 2](https://keepass.info/plugins.html#:~:text=On-Screen%20Keyboard%202) - Windows on-screen keyboard for the master password dialog. (Official catalog; current compatibility not independently verified.)
+- [QualityColumn](https://keepass.info/plugins.html#:~:text=QualityColumn) - Adds password quality to the main entry list. (Official catalog; current compatibility not independently verified.)
+- [RDPPlugin](https://keepass.info/plugins.html#:~:text=RDPPlugin) - Remote Desktop Protocol integration. (Official catalog; current compatibility not independently verified.)
+- [QrCodeGenerator](https://keepass.info/plugins.html#:~:text=QrCodeGenerator) - Displays passwords as QR codes. (Official catalog; current compatibility not independently verified.)
+- [OtpKeyProv](https://keepass.info/plugins.html#:~:text=OtpKeyProv) - Database key provider based on OATH HOTP tokens. (Official catalog; current compatibility not independently verified.)
+- [WinKee](https://keepass.info/plugins.html#:~:text=WinKee) - Windows account-based database key provider; assess its security implications. (Official catalog; current compatibility not independently verified.)
+- [KdbxLite](https://keepass.info/plugins.html#:~:text=KdbxLite) - Creates secondary KDBX files without entry attachments. (Official catalog; current compatibility not independently verified.)
+- [TheVaultExport](https://keepass.info/plugins.html#:~:text=TheVaultExport) - Exports to The Vault CSV format. (Official catalog; current compatibility not independently verified.)
+- [KeeOldFormatExport](https://keepass.info/plugins.html#:~:text=KeeOldFormatExport) - Exports to older KeePass database formats. (Official catalog; current compatibility not independently verified.)
+- [SpmImport](https://keepass.info/plugins.html#:~:text=SpmImport) - Imports data from Steganos Password Manager 16. (Official catalog; current compatibility not independently verified.)
+- [iTanMaster](https://keepass.info/plugins.html#:~:text=iTanMaster) - Manages indexed transaction authentication numbers. (Official catalog; current compatibility not independently verified.)
+- [CodeWallet 3 Import](https://keepass.info/plugins.html#:~:text=CodeWallet%203%20Import) - Imports CodeWallet 3 text exports. (Official catalog; current compatibility not independently verified.)
+- [CodeWallet 6 Konverter](https://keepass.info/plugins.html#:~:text=CodeWallet%206%20Konverter) - Converts CodeWallet 6 exports with support for group mapping. (Official catalog; current compatibility not independently verified.)
+- [eWallet Data Liberator](https://keepass.info/plugins.html#:~:text=eWallet%20Data%20Liberator) - Migration utility for eWallet data. (Official catalog; current compatibility not independently verified.)
+- [OneTimeSecretShare](https://github.com/davidsiv/KeePass-OneTimeSecretShare) - Integrates with OneTime Secret for intentional sharing of selected secrets; review the service and its trust model.
 
 ## Tools
 
@@ -322,6 +341,8 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [PowerPass](https://github.com/chopinrlz/powerpass) - PowerShell secrets management with KeePass 2 integration on Windows.
 - [keepass-auth-source](https://github.com/fishbacon/keepass-auth-source) - Emacs auth-source integration for KeePass.
 - [vault-keepassxc-client](https://github.com/hansmi/vault-keepassxc-client) - Retrieves Ansible Vault passwords through KeePassXC integration.
+- [KPLauncher](https://keepass.info/plugins.html#:~:text=KPLauncher) - Official utility for launching KeePass using a selected CPU architecture. (Official catalog; current compatibility not independently verified.)
+- [eWallet2KeePass](https://github.com/ormico/ewallet2keepass) - Converts eWallet exports to KeePass XML.
 
 ## Security
 
