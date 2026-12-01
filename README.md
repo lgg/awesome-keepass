@@ -56,6 +56,8 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [BrowsePass](https://bitbucket.org/namn/browsepass/overview) - Web application for reading KDBX files.
 - [keepass-node](https://github.com/gesellix/keepass-node) - KeePass 2 editor for Node.js with a browser frontend.
 - [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
+- [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
+- [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
 
 ### iOS Clients
 
@@ -83,6 +85,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [passifox](https://github.com/pfn/passifox) - Browser extension for filling forms from KeePass through KeePassHTTP.
 - [QuickKee](https://chromewebstore.google.com/detail/quickkee/jngjnmfmodbiogpcadigjcflkbkhfnfb) - Chrome extension for local and cloud-hosted KDBX databases; source repository not verified.
 - [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC.
+- [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
 
 ### Other Clients
 
@@ -96,6 +99,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [Pastilda](https://www.crowdsupply.com/third-pin/pastilda) - Open-source hardware password manager that works with KeePass 2.x databases and emulates a USB keyboard. ([legacy source](https://github.com/thirdpin/pastilda), [Bitbucket archive lookup](https://web.archive.org/web/*/https://bitbucket.org/thirdpin_team/pastilda))
 - [kdbxviewer](https://github.com/luelista/kdbxviewer) - Command-line tool for viewing KeePass 2 database files.
 - [KeePassHO](https://github.com/aimilin6688/KeePassHO) - KeePass client for HarmonyOS.
+- [kdbx](https://github.com/daxartio/kdbx) - Command-line client for KeePass databases.
 
 ## API Libraries
 
@@ -109,6 +113,13 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [kotpass](https://github.com/keemobile/kotpass) - Kotlin library for reading and writing KDBX 3.x and 4.x files.
 - [kdbx.dart](https://github.com/authpass/kdbx.dart) - Dart implementation of the KeePass database format.
 - [KPCLib](https://github.com/passxyz/KPCLib) - .NET Standard 2.0 build of KeePassLib.
+- [KDBXKit](https://github.com/shadone/KDBXKit) - Swift library for reading and writing KDBX 4 databases.
+- [rust-kpdb](https://github.com/sru-systems/rust-kpdb) - Rust library for reading and writing KeePass 2 and KeePassX databases.
+- [File-KDBX](https://github.com/chazmcgarvey/File-KDBX) - Perl library for encrypted KDBX databases.
+- [kdbx-placeholders](https://github.com/kee-org/kdbx-placeholders) - Library for resolving KDBX placeholders.
+- [kprpc](https://github.com/kee-org/kprpc) - JavaScript implementation of a KeePassRPC server.
+- [keepassxc-proxy-access](https://github.com/purejava/keepassxc-proxy-access) - Java library for KeePassXC proxy integration.
+- [gkpxc](https://github.com/xakep666/gkpxc) - Go client for KeePassXC browser integration.
 
 ## Plugins
 
@@ -156,6 +167,25 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [ExeIconPicker](https://github.com/Eveldee/KeePass-ExeIconPicker) - Imports icons from executable files.
 - [KeePassRDP](https://github.com/iSnackyCracky/KeePassRDP) - Remote Desktop connection integration for KeePass entries.
 - [KeePass QuickSearch](https://github.com/CennoxX/KeePass-QuickSearch) - Instant search interface for KeePass.
+- [KeeChallenge-Modern](https://github.com/tdhayer/KeeChallenge-Modern) - Updated YubiKey challenge-response key provider.
+- [Smart Certificate Key Provider](https://github.com/BodnarSoft/KeePass-Smart-Certificate-Key-Provider) - Database key provider using smart card certificates.
+- [CertKeyProvider](https://github.com/markbott/CertKeyProvider) - Database key provider using Windows certificate store certificates.
+- [KeePassPasskeyKeyProvider](https://github.com/brlumen/KeePassPasskeyKeyProvider) - Passkey-based database unlocking via Windows WebAuthn.
+- [KeePassProtectedKeyStore](https://github.com/CSquared167/KeePassProtectedKeyStore) - Protected key store support for KeePass authentication keys.
+- [KeePassRFID](https://github.com/leosac/keepassrfid) - RFID and NFC smart card key provider.
+- [KeePass2Trezor](https://github.com/elebree/KeePass2Trezor) - Trezor hardware key provider.
+- [KP2faChecker](https://github.com/tiuub/KP2faChecker) - Indicates whether websites support two-factor authentication.
+- [PasswordChangeReminder](https://github.com/tiuub/PasswordChangeReminder) - Configurable password change reminders.
+- [PEDCalc](https://github.com/Rookiestyle/PEDCalc) - Calculates password expiration dates.
+- [RuleBuilder](https://github.com/ihanson/KeePass-Rule-Builder) - Entry-specific password generation rules.
+- [FluentPass](https://github.com/YoungSx/fluentpass) - Fluent Design interface plugin for KeePass 2.
+- [FluentTheme](https://github.com/WestMc002/KeePass-Fluent-Theme) - Windows 11-inspired KeePass themes.
+- [KeePassTimestampChanger](https://github.com/JanisEst/KeePassTimestampChanger) - Edits entry timestamps; changes can affect synchronization.
+- [WebAutoType](https://sourceforge.net/projects/webautotype/) - URL-based matching for browser Auto-Type.
+- [KPEnhancedEntryView](https://sourceforge.net/projects/kpenhentryview/) - Enhanced entry details panel with editable fields.
+- [IOProtocolExt](https://keepass.info/help/v2/ioconnect.html) - Official extension for SCP, SFTP and FTPS on Windows.
+- [KPUInput](https://keepass.info/help/kb/autotype_wayland.html) - Official Auto-Type plugin for Linux Wayland sessions.
+- [KeeAutoExec](https://keepass.info/help/kb/trigger_examples.html) - Official plugin for automatically opening additional databases.
 
 ## Tools
 
@@ -179,6 +209,22 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePassXC Proxy Rust](https://github.com/varjolintu/keepassxc-proxy-rust) - Native Messaging proxy for KeePassXC browser integrations.
 - [KeePass Icons](https://github.com/Rhodney/keepass-icons) - Icon collection for KeePass entries.
 - [PlgxExtractor](https://github.com/Geograph-us/PlgxExtractor) - Utility for unpacking KeePass plugin packages.
+- [keepassxc-proxy-client](https://github.com/hargoniX/keepassxc-proxy-client) - Command-line client for KeePassXC proxy integration.
+- [kpxcpc](https://github.com/nwwdles/kpxcpc) - Command-line client for the KeePassXC proxy.
+- [keepassxc-cli (biometric wrapper)](https://github.com/mietzen/keepassxc-cli) - KeePassXC command-line wrapper with biometric unlocking.
+- [KeePassXC Mail](https://github.com/kkapsner/keepassxc-mail) - MailExtension integration with KeePassXC.
+- [Alfred KeePassXC Workflow](https://github.com/lxbrvr/alfred-keepassxc-workflow) - Alfred workflow for accessing KeePassXC entries.
+- [medic](https://github.com/sts10/medic) - Password health checker for KeePass databases.
+- [pass-to-keepassxc](https://github.com/proprietary/pass-to-keepassxc) - Migration from pass password stores to KeePassXC.
+- [enpass2keepassxc](https://github.com/nilsding/enpass2keepassxc) - Converts Enpass JSON exports to KeePassXC-compatible XML.
+- [keepassxc-fzf](https://github.com/creusvictor/keepassxc-fzf) - Interactive terminal search for KeePassXC entries using fzf.
+- [keepassxc-dmenu](https://github.com/natrys/keepassxc-dmenu) - Dmenu-based KeePassXC entry selection and Auto-Type.
+- [keepassxc-ssh-agent](https://github.com/mietzen/keepassxc-ssh-agent) - macOS SSH agent proxy with Touch ID integration.
+- [Vicinae KeePassXC](https://github.com/sagebind/vicinae-keepassxc) - Vicinae integration for KeePassXC Auto-Type.
+- [StreamDeck KeePass](https://github.com/VictorGrycuk/StreamDeck-KeePass) - Stream Deck integration for KeePass databases.
+- [ykDroid](https://github.com/pp3345/ykDroid) - Android YubiKey challenge-response USB and NFC driver.
+- [K2AUSBKeyboard](https://github.com/whs/K2AUSBKeyboard) - USB keyboard plugin for Keepass2Android.
+- [keypaste](https://github.com/notinferred/keypaste) - Local KDBX-based secrets manager with configurable approval rules.
 
 ## Security
 
