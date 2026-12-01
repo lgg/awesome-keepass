@@ -273,21 +273,21 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Synchronization with alternative database formats.
 - [KPFieldsAdminConsole](https://sourceforge.net/projects/kpfieldsadminconsole/) - Statistics and bulk editing of entry fields.
 - [KeePassVeraCryptMount](https://github.com/F2NA50OC1/KeePassVeraCryptMount) - VeraCrypt volume mounting integration.
-- [KeeModifiedBy](https://keepass.info/plugins.html#:~:text=KeeModifiedBy) - Records the operating system account and computer that edited an entry. (Official catalog; current compatibility not independently verified.)
-- [On-Screen Keyboard 2](https://keepass.info/plugins.html#:~:text=On-Screen%20Keyboard%202) - Windows on-screen keyboard for the master password dialog. (Official catalog; current compatibility not independently verified.)
-- [QualityColumn](https://keepass.info/plugins.html#:~:text=QualityColumn) - Adds password quality to the main entry list. (Official catalog; current compatibility not independently verified.)
-- [RDPPlugin](https://keepass.info/plugins.html#:~:text=RDPPlugin) - Remote Desktop Protocol integration. (Official catalog; current compatibility not independently verified.)
-- [QrCodeGenerator](https://keepass.info/plugins.html#:~:text=QrCodeGenerator) - Displays passwords as QR codes. (Official catalog; current compatibility not independently verified.)
-- [OtpKeyProv](https://keepass.info/plugins.html#:~:text=OtpKeyProv) - Database key provider based on OATH HOTP tokens. (Official catalog; current compatibility not independently verified.)
-- [WinKee](https://keepass.info/plugins.html#:~:text=WinKee) - Windows account-based database key provider; assess its security implications. (Official catalog; current compatibility not independently verified.)
-- [KdbxLite](https://keepass.info/plugins.html#:~:text=KdbxLite) - Creates secondary KDBX files without entry attachments. (Official catalog; current compatibility not independently verified.)
-- [TheVaultExport](https://keepass.info/plugins.html#:~:text=TheVaultExport) - Exports to The Vault CSV format. (Official catalog; current compatibility not independently verified.)
-- [KeeOldFormatExport](https://keepass.info/plugins.html#:~:text=KeeOldFormatExport) - Exports to older KeePass database formats. (Official catalog; current compatibility not independently verified.)
-- [SpmImport](https://keepass.info/plugins.html#:~:text=SpmImport) - Imports data from Steganos Password Manager 16. (Official catalog; current compatibility not independently verified.)
-- [iTanMaster](https://keepass.info/plugins.html#:~:text=iTanMaster) - Manages indexed transaction authentication numbers. (Official catalog; current compatibility not independently verified.)
-- [CodeWallet 3 Import](https://keepass.info/plugins.html#:~:text=CodeWallet%203%20Import) - Imports CodeWallet 3 text exports. (Official catalog; current compatibility not independently verified.)
-- [CodeWallet 6 Konverter](https://keepass.info/plugins.html#:~:text=CodeWallet%206%20Konverter) - Converts CodeWallet 6 exports with support for group mapping. (Official catalog; current compatibility not independently verified.)
-- [eWallet Data Liberator](https://keepass.info/plugins.html#:~:text=eWallet%20Data%20Liberator) - Migration utility for eWallet data. (Official catalog; current compatibility not independently verified.)
+- [KeeModifiedBy](https://keepass.info/plugins.html#keemodifiedby) - Records the operating system account and computer that edited an entry. (Official catalog; current compatibility not independently verified.)
+- [On-Screen Keyboard 2](https://keepass.info/plugins.html#osk2) - Windows on-screen keyboard for the master password dialog. (Official catalog; current compatibility not independently verified.)
+- [QualityColumn](https://keepass.info/plugins.html#qcol) - Adds password quality to the main entry list. (Official catalog; current compatibility not independently verified.)
+- [RDPPlugin](https://keepass.info/plugins.html#rdpplugin) - Remote Desktop Protocol integration. (Official catalog; current compatibility not independently verified.)
+- [QrCodeGenerator](https://keepass.info/plugins.html#qrcodegen) - Displays passwords as QR codes. (Official catalog; current compatibility not independently verified.)
+- [OtpKeyProv](https://keepass.info/plugins.html#otpkeyprov) - Database key provider based on OATH HOTP tokens. (Official catalog; current compatibility not independently verified.)
+- [WinKee](https://keepass.info/plugins.html#winkee) - Windows account-based database key provider; assess its security implications. (Official catalog; current compatibility not independently verified.)
+- [KdbxLite](https://keepass.info/plugins.html#kdbxlite) - Creates secondary KDBX files without entry attachments. (Official catalog; current compatibility not independently verified.)
+- [TheVaultExport](https://keepass.info/plugins.html#thevault) - Exports to The Vault CSV format. (Official catalog; current compatibility not independently verified.)
+- [KeeOldFormatExport](https://keepass.info/plugins.html#keeoldfmt) - Exports to older KeePass database formats. (Official catalog; current compatibility not independently verified.)
+- [SpmImport](https://keepass.info/plugins.html#spmimport) - Imports data from Steganos Password Manager 16. (Official catalog; current compatibility not independently verified.)
+- [iTanMaster](https://keepass.info/plugins.html#itanmaster) - Manages indexed transaction authentication numbers. (Official catalog; current compatibility not independently verified.)
+- [CodeWallet 3 Import](https://keepass.info/plugins.html#cw3import) - Imports CodeWallet 3 text exports. (Official catalog; current compatibility not independently verified.)
+- [CodeWallet 6 Konverter](https://keepass.info/plugins.html#cw6tocsv) - Converts CodeWallet 6 exports with support for group mapping. (Official catalog; current compatibility not independently verified.)
+- [eWallet Data Liberator](https://keepass.info/plugins.html#ewalletdatalib) - Migration utility for eWallet data. (Official catalog; current compatibility not independently verified.)
 - [OneTimeSecretShare](https://github.com/davidsiv/KeePass-OneTimeSecretShare) - Integrates with OneTime Secret for intentional sharing of selected secrets; review the service and its trust model.
 - [DoubleClueKeePassPlugin](https://github.com/HWS-DoubleClue/IAM-Password-Manager) - DoubleClue CloudSafe integration for database storage protected by MFA.
 - [KeePassOpenId](https://github.com/khelmar/KeePassOpenId) - Associates entries with OpenID provider accounts.
@@ -362,7 +362,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [PowerPass](https://github.com/chopinrlz/powerpass) - PowerShell secrets management with KeePass 2 integration on Windows.
 - [keepass-auth-source](https://github.com/fishbacon/keepass-auth-source) - Emacs auth-source integration for KeePass.
 - [vault-keepassxc-client](https://github.com/hansmi/vault-keepassxc-client) - Retrieves Ansible Vault passwords through KeePassXC integration.
-- [KPLauncher](https://keepass.info/plugins.html#:~:text=KPLauncher) - Official utility for launching KeePass using a selected CPU architecture. (Official catalog; current compatibility not independently verified.)
+- [KPLauncher](https://keepass.info/plugins.html#kplauncher) - Official utility for launching KeePass using a selected CPU architecture. (Official catalog; current compatibility not independently verified.)
 - [eWallet2KeePass](https://github.com/ormico/ewallet2keepass) - Converts eWallet exports to KeePass XML.
 - [KRunner KeePassXC](https://github.com/naglfar/krunner-keepassxc) - KRunner integration for KeePassXC using Secret Service.
 
