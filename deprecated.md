@@ -1,6 +1,6 @@
 # Deprecated Projects
 
-Projects listed here are archived, discontinued, deprecated, or otherwise no longer recommended for the main list. Historical entries do not imply a formal upstream deprecation.
+Projects listed here are archived, discontinued, deprecated, or otherwise no longer recommended for the main list. Historical entries do not imply a formal upstream deprecation. These links are provided for historical reference, not as installation recommendations; old software may have unpatched vulnerabilities.
 
 ## Clients
 
@@ -96,6 +96,5 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassPluginsSourceCode](https://github.com/jmevel/KeePassPluginsSourceCode) - Archived plugin source extraction tool.
 - [kdbxpasswordpwned](https://github.com/fopina/kdbxpasswordpwned) - Archived password breach checking utility.
 - [python-keepassx](https://github.com/jamesls/python-keepassx) - Historical command-line client for KeePassX.
-- [KeePass cloud keys](https://github.com/Luzifer/cloudkeys-go) - Archived self-hosted KeePass alternative; KDBX interoperability not established.
 - [keepass-fidelity (original)](https://github.com/choelzl/keepass-fidelity) - Archived predecessor of the Helcel project.
 - [KeePass-IconFetch](https://github.com/tzii/KeePass-IconFetch) - Archived icon fetcher; see KeeFetch.
