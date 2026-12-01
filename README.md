@@ -205,6 +205,8 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [kdbx-core](https://github.com/BigToEstDev/kdbx-core) - Early-stage Rust KDBX 4 engine.
 - [keepass-core](https://github.com/Marmaladesoul/keepass-core) - Rust library for KDBX 3 and 4 round-trip operations and three-way merge.
 - [libkeepass-directory-helper](https://github.com/dawinaj/libkeepass-directory-helper) - Header-only helper for navigating libkeepass entry and group trees.
+- [xp-forge KeePass](https://github.com/xp-forge/keepass) - PHP library for read access to KeePass database files.
+- [keepassxc-async](https://github.com/just-max/python-keepassxc-async) - Asyncio-compatible Python client for the KeePassXC browser protocol.
 
 ## Plugins
 
@@ -407,6 +409,8 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePassRunAsPlugin](https://github.com/6cUbi57z/KeePassRunAsPlugin) - Legacy plugin for starting applications using selected credentials.
 - [RamzX Unlock](https://github.com/RamzXHQ/RamzX-Unlock) - Alpha Windows Hello integration for KeePass 2.60+.
 - [RamzX OTP](https://github.com/RamzXHQ/RamzX-OTP) - Alpha TOTP and HOTP plugin with QR import.
+- [KeeWeb plugins](https://github.com/keeweb/keeweb-plugins) - Upstream KeeWeb plugin and translation repository.
+- [KeeWeb Iconify](https://github.com/KeJunMao/keeweb-plugin-iconify) - Custom icons from Iconify for KeeWeb.
 
 ## Tools
 
@@ -525,6 +529,20 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [OmaKeePick](https://github.com/mirecad/omakeepick) - Read-only KeePass picker for Omarchy.
 - [switchenv](https://github.com/christiaanwesterbeek/switchenv) - Switches application environment files using KeePass entries.
 - [SuperCmd KeePass](https://github.com/joaogsleite/supercmd-keepass) - Experimental read-only KDBX viewer for SuperCmd and Raycast.
+- [PassUp](https://github.com/1uckyPh4nt0m/PassUp) - Password update utility supporting KeePass-compatible vaults.
+- [bw2kpxc](https://github.com/iamgreggarcia/bw2kpxc) - Converts Bitwarden JSON exports to KeePassXC-compatible CSV.
+- [migrateKasperskyPasswordManagerToKeePassXC](https://github.com/mikejkelley/migrateKasperskyPasswordManagerToKeePassXC) - Converts Kaspersky Password Manager text exports to CSV for KeePassXC.
+- [KeeWeb on YunoHost](https://github.com/YunoHost-Apps/keeweb_ynh) - YunoHost package for KeeWeb.
+- [andcli](https://github.com/tjblackheart/andcli) - Terminal 2FA authenticator supporting KDBX vaults.
+- [uTools KeePassXC](https://github.com/trentlee0/utools-keepassxc) - uTools launcher integration using KeePassXC CLI.
+- [keepassxc-wsl](https://github.com/is-blackhole/keepassxc-wsl) - Accesses KeePassXC running on Windows from WSL using its browser integration.
+- [KeePassXC Cloud Sync](https://github.com/gamba69/KeePassXC-Cloud-Sync) - Windows utility for synchronizing encrypted KDBX files across cloud storage providers.
+- [kwallet-password-import](https://github.com/Tojori/kwallet-password-import) - Imports KeePassXC CSV exports into KDE Wallet.
+- [sesam](https://github.com/john-athan/sesam) - macOS search interface for KeePassXC, 1Password and Keychain.
+- [keepassxcfilter](https://github.com/johndoe31415/keepassxcfilter) - Filters KeePassXC database entries by tags.
+- [buttercup-to-keepassxc](https://github.com/kevinoliveira/buttercup-to-keepassxc) - Converts Buttercup exports to KeePassXC-compatible CSV.
+- [KPM2CSV](https://github.com/Th3Shadowbroker/KPM2CSV) - Converts Kaspersky Password Manager exports into CSV.
+- [KeePassToKaspersky](https://github.com/hyuse98/KeePassToKaspersky) - Converts KeePassXC CSV exports to the Kaspersky Password Manager format.
 
 ## Security
 
@@ -559,6 +577,8 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePass plugins by Dirk Heitzmann](https://github.com/dirkheitzmann/keepass-plugins) - Author-maintained overview and version information for KeePass plugins.
 - [KeePass Chinese Translation](https://github.com/LightAPIs/KeePass-cn) - Simplified Chinese language resources for KeePass.
 - [KDBX from scratch](https://github.com/bongani-m/kdbx-from-scratch) - Educational Rust KDBX parser and accompanying articles.
+- [German passphrase word lists](https://github.com/diplomendstadium/wortlisten) - German word lists for KeePassXC passphrase generation.
+- [Awesome KeeWeb](https://github.com/emamut/awesome-keeweb) - Additional curated list of KeeWeb plugins and themes.
 
 ### Docs and Articles RU
 
