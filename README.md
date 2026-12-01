@@ -68,6 +68,7 @@ KeePass is a password manager ecosystem built around encrypted local database fi
 - [KeePassDX](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) - KeePass password manager for Android. ([source](https://github.com/Kunzisoft/KeePassDX))
 - [TinyKeePass](https://github.com/sorz/TinyKeePass) - Simple read-only KeePass Android app written in Java and Kotlin.
 - [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault))
+- [KashPass](https://kashpass.onekash.org) - Android client that opens a KDBX 4 file through the system file picker, edits it and saves it back, with no network access. ([source](https://github.com/OneKashLabs/KashPass))
 
 ### Browser Extensions
 
