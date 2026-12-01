@@ -2,7 +2,7 @@
 
 KeePass is a password manager ecosystem built around encrypted local database files. This list curates clients, libraries, plugins, tools, security research, and documentation for KeePass-compatible projects.
 
-Projects are listed for discovery, not as security endorsements. Import and export utilities may produce unencrypted files; handle them with care. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md). Research records: [official plugin reconciliation](./doc/official-plugin-review.md), [GitHub topic review](./doc/github-topic-review.md), and [related topics](./doc/related-topic-review.md).
+Projects are listed for discovery, not as security endorsements. Import and export utilities may produce unencrypted files; handle them with care. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md).
 
 ## Contents
 
