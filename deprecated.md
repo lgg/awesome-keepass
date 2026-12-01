@@ -8,7 +8,6 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [keepass4web](https://github.com/lixmal/keepass4web/) - Web frontend for serving KeePass database entries. Deprecated.
 - [MiniKeePass](https://github.com/MiniKeePass/MiniKeePass) - Discontinued KeePass client for iOS.
 - [Tusk](https://github.com/subdavis/Tusk) - Archived KeePass-compatible browser extension for filling passwords.
-
 - [KeepShare](https://github.com/pfn/keepshare) - Historical Android KeePass client; repository last updated in 2017.
 - [PassDrop 2](https://apps.apple.com/us/app/passdrop-2/id1206056096) - Legacy KeePass 1.x client with Dropbox synchronization; last App Store update in 2017.
 - [KeePassPPC and KeePassSD](https://keepasssd.sourceforge.net/) - Historical ports for Pocket PC and Windows Mobile devices.
@@ -16,7 +15,26 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassMobile](https://keepass.info/download.html) - Historical J2ME port; the official downloads page links to its archived package.
 - [KeePassJ2ME](https://keepassj2me.sourceforge.net/) - Historical Java ME client for mobile phones.
 - [OwnKeePass](https://openrepos.net/content/jobe/ownkeepass) - Legacy Sailfish OS client; current maintenance not verified.
+- [keepass-node](https://github.com/gesellix/keepass-node) - Archived Node.js editor with a web frontend.
+- [Nextcloud KeeWeb](https://github.com/jhass/nextcloud-keeweb) - Archived Nextcloud integration for KeeWeb.
+- [keemob](https://github.com/alex-shpak/keemob) - Archived Cordova wrapper for KeeWeb.
+- [Passafari](https://github.com/mmichaa/passafari.safariextension) - Archived Safari integration using KeePassHTTP.
+- [KeePassHTTP Connector](https://github.com/smorks/keepasshttp-connector) - Deprecated browser extension for KeePassHTTP.
+- [KeePass Touch (archived repository)](https://github.com/Jellyfrog/KeePass-Touch) - Archived client source repository; this does not establish the status of the App Store app.
 
 ## API Libraries
 
 - [libkeepass](https://github.com/libkeepass/libkeepass) - Deprecated Python library for reading KeePass databases.
+- [keepassxc-client-library](https://github.com/Skycoder42/keepassxc-client-library) - Archived C++ client library for the KeePassXC browser API.
+
+## Plugins
+- [QuickSearch (original)](https://github.com/iamkarlson/keepass-quicksearch) - Archived predecessor of the maintained QuickSearch fork.
+- [SftpSync (Shellster fork)](https://github.com/shellster/keepass-sftp-sync) - Archived SFTP synchronization plugin fork.
+- [KeePass Vault Sync Plugin](https://github.com/Orange-OpenSource/keepass-vault-sync-plugin) - Archived HashiCorp Vault synchronization plugin.
+- [KeeShare](https://github.com/hicknhack-software/KeeShare) - Archived KeePass password-sharing plugin.
+
+## Tools
+- [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
+- [keepassxc-pwned](https://github.com/purarue/keepassxc-pwned) - Archived password breach checking utility.
+- [pam-keepassxc](https://github.com/m00nwtchr/pam-keepassxc) - Archived PAM integration for KeePassXC.
+- [lastpass-to-keepass](https://github.com/tibdex/lastpass-to-keepass) - Archived LastPass CSV to KeePass XML converter.
