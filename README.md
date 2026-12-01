@@ -1,10 +1,11 @@
-# Awesome KeePass Projects [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
 <p align="center">
   <img src="docs/assets/logo.svg" alt="Awesome KeePass Projects logo" width="200"/>
 </p>
 
+<h1 align="center">Awesome KeePass Projects</h1>
+
 <p align="center">
+  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"/></a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-CC0%201.0-lightgrey" alt="License: CC0 1.0"/>
   </a>
