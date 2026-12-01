@@ -2,7 +2,7 @@
 
 KeePass is a password manager ecosystem built around encrypted local database files. This list curates clients, libraries, plugins, tools, security research, and documentation for KeePass-compatible projects.
 
-Projects are listed for discovery, not as security endorsements. Import and export utilities may produce unencrypted files; handle them with care. Review source code, maintenance status, and permissions before trusting a project with a real vault. Historical projects are listed in [deprecated.md](./deprecated.md).
+Projects are listed for discovery, not as security endorsements. Review source code, maintenance, and permissions before using real credentials. Import and export utilities may produce unencrypted files; handle them with care. Historical projects are listed in [deprecated.md](./deprecated.md).
 
 ## Contents
 
@@ -26,18 +26,15 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 
 ### Cross-platform Clients
 
-- [KeePass](https://sourceforge.net/projects/keepass/) - Official KeePass client. ([unofficial source mirror](https://github.com/dlech/KeePass2.x))
+- [KeePass](https://keepass.info/download.html) - Original KeePass client for Windows, also runs on Mono. ([SourceForge](https://sourceforge.net/projects/keepass/), [unofficial source mirror](https://github.com/dlech/KeePass2.x))
 - [KeePassXC](https://keepassxc.org/) - Cross-platform community fork of KeePass. ([source](https://github.com/keepassxreboot/keepassxc))
-- [KeeWeb](https://keeweb.info/) - Free cross-platform password manager compatible with KeePass. ([source](https://github.com/keeweb/keeweb))
+- [KeeWeb](https://keeweb.info/) - Desktop and web password manager compatible with KeePass. ([source](https://github.com/keeweb/keeweb))
 - [AuthPass](https://github.com/authpass/authpass) - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
 - [KeePass Electron](https://github.com/IlyaPomaskin/KeePass-electron) - Desktop HTML5 client for KeePass 2 databases.
-- [OneKeePass](https://github.com/OneKeePass/desktop) - Secure password manager for macOS, Linux, and Windows.
+- [OneKeePass](https://github.com/OneKeePass/desktop) - KeePass-compatible password manager for macOS, Linux, and Windows.
 - [KeeStone](https://github.com/lyj404/keestone) - Cross-platform Flutter password manager supporting KDBX 3.x and 4.x, WebDAV sync, TOTP, and biometric unlock.
-- [pt.KeePass](https://github.com/panteam-net/pt.KeePass) - Cross-platform port of KeePass.
 - [PassXYZ.Vault2](https://github.com/passxyz/Vault2) - KeePass-compatible client built with .NET MAUI.
 - [wxKeePass](https://github.com/ssrlive/wxKeePass) - Rust and wxWidgets KeePass database manager.
-- [Passlane](https://github.com/anssip/passlane) - KeePass-compatible password manager with OTP and hardware-key support.
-- [PineVault](https://github.com/caochuankuan/PineVault) - Offline-first password manager supporting KDBX import and export and WebDAV synchronization.
 - [KeyNest](https://github.com/MoshiNop/KeyNest) - Flutter password manager with native KDBX 3.1 and 4.x support.
 - [Keyrust](https://github.com/downlevel/keyrust) - Early-stage Rust and Tauri desktop client for KDBX; keep backups when evaluating it.
 - [RustPass](https://github.com/laurentvv/RustPass) - Rust desktop and command-line password manager supporting KDBX 3.1 and 4.1.
@@ -45,26 +42,25 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KDBX Vault](https://github.com/BigToEstDev/kdbx-vault) - Early-stage Android and desktop client using the kdbx-core engine.
 - [KeeRust](https://github.com/luotyzl/KeeRust) - Tauri and Rust rewrite of the KeeWeb desktop application.
 - [Vaulty](https://github.com/jolovicdev/vaulty) - Offline Windows and Linux client for KDBX 3.1 and 4.
-- [VaultPeer](https://github.com/mHamzaIqbal1998/VaultPeer-Desktop) - KDBX client with peer-to-peer synchronization. ([Android](https://github.com/mHamzaIqbal1998/VaultPeer-Mobile), [sync node](https://github.com/mHamzaIqbal1998/VaultPeer-ServerNode), [project site](https://github.com/mHamzaIqbal1998/VaultPeer))
 
 ### Windows Clients
 
-- [KeePass](https://keepass.info/download.html) - Official Windows desktop client.
 - [ModernKeePass](https://github.com/wismna/ModernKeePass) - KDBX password manager for the Windows Store.
-- [KeePass4D](https://github.com/evpobr/KeePass4D) - KeePass password manager written in Delphi with KDBX format support.
+- [KeePass4D](https://github.com/evpobr/KeePass4D) - Delphi password manager with KDBX support.
 - [ZKeypass](https://github.com/zapps-ltd/ZKeypass) - Portable KDBX client for Windows with an emphasis on screen-reader accessibility.
 - [Mikoshi](https://github.com/ElmTran/mikoshi) - Keyboard-first Windows client that opens and saves KDBX files.
 - [Vaultline](https://github.com/evega85/vaultline) - Minimal Windows client for KDBX 4 with search and Auto-Type.
 - [YaoShiWo](https://github.com/liwg1/yaoshiwo) - Local Windows client that reads and writes KeePass databases.
 - [keepassity](https://github.com/simplenty/keepassity) - WinUI 3 and Rust client with WebDAV synchronization.
+- [VaultPeer](https://github.com/mHamzaIqbal1998/VaultPeer-Desktop) - Windows KDBX client with peer-to-peer synchronization. ([Android](https://github.com/mHamzaIqbal1998/VaultPeer-Mobile), [sync node](https://github.com/mHamzaIqbal1998/VaultPeer-ServerNode), [project site](https://github.com/mHamzaIqbal1998/VaultPeer))
 
 ### macOS Clients
 
 - [MacPass](https://macpass.app/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/))
 - [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium))
 - [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox))
-- [KyPass Companion](http://www.kyuran.be/software/kypass4mac/) - Historical closed-source native KeePass-compatible client for macOS; original page unavailable during link review.
-- [KeeForge](https://github.com/KeeForge/KeeForge) - Open-source KeePass-compatible client for iPhone, iPad, and Mac.
+- [KyPass Companion](https://apps.apple.com/us/app/kypass/id555293879) - Closed-source macOS KeePass client.
+- [KeeForge](https://github.com/KeeForge/KeeForge) - Native iPhone, iPad and Mac client (public beta; KDBX 3.1 read-only, KDBX 4 read/write).
 - [Latchkee](https://github.com/ram-govi/latchkee) - Sandboxed macOS viewer for KDBX 4 with Touch ID unlocking.
 - [Kept](https://github.com/rbxrootx/kept) - Read-only native macOS viewer with TOTP and live reload.
 - [Hush](https://github.com/daviidltp/hush) - Beta native SwiftUI KDBX client; upstream notes no external security audit.
@@ -73,9 +69,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 ### Web Clients
 
 - [Bypass Web](https://github.com/yaroshevych/bypass/tree/main/web) - Offline browser-based KeePass client distributed as a standalone HTML file, with KDBX 3.x and 4.x support.
-- [KeeWeb](https://github.com/keeweb/keeweb) - Free cross-platform password manager compatible with KeePass.
 - [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust rewrite of keepass4web.
-- [BrowsePass](https://bitbucket.org/namn/browsepass/src) - Web application for reading KDBX files.
 - [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
 - [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
 - [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
@@ -107,33 +101,29 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
 - [Vault](https://github.com/arsvechkarev/Vault) - Android password manager based on the KDBX format.
 - [Snaplock](https://github.com/erenmalkoc/snaplock-v2) - Android KDBX client with support for nested groups, attachments, key files and TOTP.
-- [PassVault](https://github.com/jksalcedo/PassVault) - Offline Android password manager with KeePass CSV and KDBX import.
 - [KeeBerry](https://github.com/keeberry/keeberry) - Lightweight Android KDBX client.
 - [Vaultix](https://github.com/Chaniug/Vaultix) - Android client supporting local KDBX 4 and Bitwarden-compatible remote vaults.
 - [aikotoba](https://github.com/wanderwildwood/aikotoba) - Password and OTP manager for Kompakt using KDBX 3 and 4.
+- [KeePass Fidelity](https://github.com/helcel-net/keepass-fidelity) - Android loyalty card manager with standalone KDBX storage or Keepass2Android integration.
 
 ### Browser Extensions
 
 - [Kee](https://github.com/kee-org/browser-addon) - Browser add-on for linking Firefox and Chrome to Kee Vault or KeePass.
 - [KeePassXC-Browser](https://github.com/keepassxreboot/keepassxc-browser) - Browser extension for using KeePassXC with Chrome and Firefox.
-- [keepass-chrome](https://github.com/btd/keepass-chrome) - Proof-of-concept extension for loading KDBX files and managing passwords.
-- [passifox](https://github.com/pfn/passifox) - Browser extension for filling forms from KeePass through KeePassHTTP.
-- [QuickKee](https://chromewebstore.google.com/detail/quickkee/jngjnmfmodbiogpcadigjcflkbkhfnfb) - Chrome extension for local and cloud-hosted KDBX databases; source repository not verified.
+- [QuickKee](https://github.com/LotemAm/quickkee) - Chrome MV3 extension for local and cloud-hosted KDBX databases. ([Chrome Web Store](https://chromewebstore.google.com/detail/quickkee/jngjnmfmodbiogpcadigjcflkbkhfnfb))
 - [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC, also known as KeePassHelper.
-- [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
 - [KeeForm](https://keeform.org/) - Browser form-filling integration via KeePass URL overrides.
 - [URL in Title Bar](https://github.com/erichgoldman/add-url-to-window-title) - Browser extension adding the current URL to window titles for Auto-Type matching.
-- [chromeIPass](https://github.com/alan-null/chromeIPass) - Updated Chromium integration for KeePass using KeePassHTTP.
 - [Cycle Input Focus Plus](https://addons.mozilla.org/en-US/firefox/addon/cycle-input-focus-plus/) - Firefox shortcuts for moving between form fields during Auto-Type.
-- [Keywi](https://github.com/LEDfan/keywi) - Minimal Firefox integration with KeePassHTTP.
-- [Tusk](https://github.com/subdavis/Tusk) - KeePass-compatible browser extension, revived in 2024; latest tagged release verified as v2024.8.2, with repository activity in November 2026.
+- [Tusk](https://github.com/subdavis/Tusk) - KeePass-compatible browser extension for direct KDBX access.
+- [KeePassFerry](https://github.com/KeePassFerry/KeePassFerry) - KeePass 2 browser extension and Windows plugin using Native Messaging.
 
 ### Other Clients
 
 - [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
 - [Bypass](https://github.com/yaroshevych/bypass) - Modern terminal secrets manager for KeePass KDBX 3.x and 4.x vaults on Linux and macOS.
 - [kpcli](https://kpcli.sourceforge.io/) - Command-line interface for KeePass 1.x and 2.x database files.
-- [KeePassTouch](https://github.com/DannyGB/KeePassTouch) - Ubuntu Touch version of KeePass.
+- [KeePassTouch](https://github.com/DannyGB/KeePassTouch) - KeePass client for Ubuntu Touch.
 - [passhole](https://github.com/Evidlo/passhole) - Command-line password manager inspired by pass.
 - [keepmenu](https://github.com/firecat53/keepmenu) - Dmenu, Rofi, and Wofi-style frontend for auto-type and managing KeePass databases.
 - [Pastilda](https://www.crowdsupply.com/third-pin/pastilda) - Open-source hardware password manager that works with KeePass 2.x databases and emulates a USB keyboard. ([legacy source](https://github.com/thirdpin/pastilda), [Bitbucket archive lookup](https://web.archive.org/web/*/https://bitbucket.org/thirdpin_team/pastilda))
@@ -142,7 +132,6 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [kdbx](https://github.com/daxartio/kdbx) - Command-line client for KeePass databases.
 - [keydex](https://github.com/shikaan/keydex) - Terminal client for KeePass databases.
 - [keepass-mode](https://github.com/ifosch/keepass-mode) - Emacs mode for opening KeePass databases.
-- [Docker KeePassXC](https://github.com/linuxserver/docker-keepassxc) - Container image with a browser-accessible KeePassXC desktop.
 - [kpmenu](https://github.com/AlessioDP/kpmenu) - Dmenu and Rofi frontend for KeePass.
 - [qubes-keepass](https://github.com/codewhitesec/qubes-keepass) - Rofi frontend for KeePassXC on Qubes OS.
 - [rkeep](https://github.com/leaty/rkeep) - Persistent KeePass backend with support for terminal menu frontends.
@@ -150,7 +139,6 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [kpxhs](https://github.com/akazukin5151/kpxhs) - Interactive terminal viewer for KeePass databases.
 - [pw](https://github.com/sschmid/pw-terminal-password-manager) - Fzf-based terminal password manager with KeePassXC integration.
 - [KDBXStudio](https://github.com/cumakurt/kdbxstudio) - Qt6 Linux client for KDBX 4 with KeePassXC-Browser integration.
-- [FlipPass](https://github.com/Arckanos/FlipPass) - Flipper Zero client for opening and editing KDBX databases; upstream warns about optional cached unlocking and weaker KDF settings.
 - [elkee](https://github.com/KeyWeeUsr/elkee) - Native KeePass client for Emacs.
 - [keetui](https://github.com/sircraig/keetui) - Terminal interface for KeePass-compatible databases.
 - [keepasst](https://github.com/rpmodell/keepasst) - Terminal password manager for KeePass 2.
@@ -159,6 +147,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [keetui (Go)](https://github.com/rmarchei/keetui) - Go terminal interface for KDBX databases.
 - [gokpcli](https://github.com/Raggaer/gokpcli) - Console client for navigating KDBX databases.
 - [KeePass Keyboard for Sailfish OS](https://github.com/solboki/keepass-kbd) - Keyboard layout integrating a local KeePass database.
+- [Passlane](https://github.com/Northern-Peaks-Development/passlane) - Command-line password manager and authenticator using KeePass databases.
 
 ## API Libraries
 
@@ -239,7 +228,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePassBrowserImporter](https://github.com/JanisEst/KeePassBrowserImporter) - Imports credentials from web browsers.
 - [WinHelloUnlock](https://github.com/Angelelz/WinHelloUnlock) - Database unlocking through Windows Hello.
 - [KeePassQRCodeView](https://github.com/JanisEst/KeePassQRCodeView) - Displays entry fields as QR codes.
-- [KeePassPasskey](https://github.com/yusei36/KeePassPasskey) - Native Windows 11 passkey provider for KeePass.
+- [KeePassPasskey](https://github.com/yusei36/KeePassPasskey) - Passkey integration for KeePass on Windows.
 - [ColoredPassword](https://github.com/Rookiestyle/ColoredPassword) - Color-coded password characters.
 - [AdvancedAutoType](https://github.com/Rookiestyle/AdvancedAutoType) - Additional Auto-Type features.
 - [GlobalSearch](https://github.com/Rookiestyle/GlobalSearch) - Search across open KeePass databases.
@@ -277,7 +266,6 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KPFloatingPanel](https://github.com/mitchcapper/KPFloatingPanel) - Floating panel for quick access to KeePass entries.
 - [PatternPass](https://github.com/zedseven/PatternPass) - Stores and displays pattern-based passwords.
 - [SimpleSelectionExport](https://github.com/markjszy/SimpleSelectionExport) - Exports selected entries to a plain text file.
-- [KeePassFerry](https://github.com/KeePassFerry/KeePassFerry) - Browser integration for KeePass 2 on Windows using Native Messaging.
 - [Character Copy](https://github.com/SketchingDev/Character-Copy) - Copies selected characters from entry passwords.
 - [OneVault](https://github.com/juanii/OneVault) - Imports 1Password OPVault bundles.
 - [OnePIF](https://github.com/juanii/OnePIF) - Imports 1Password Interchange Format files.
@@ -293,12 +281,11 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeepLastEntry](https://github.com/ArtyoZ/KeepLastEntry) - Restores the last selected entry.
 - [KeeUnicodeURL](https://github.com/ArtyoZ/KeeUnicodeURL) - Displays Unicode representations of internationalized domain names.
 - [Title Display](https://github.com/apollo2k4/titledisplay) - Customizes the main window title.
-- [KeePassCPEO](https://github.com/quinterojose/KeePassCPEO) - Custom password expiration options.
+- [KeePassCPEO](https://github.com/quinterojose/KeePassCPEO) - Adds custom options to the password expiration menu.
 - [QualityHighlighter](https://github.com/sdrichter/QualityHighlighter) - Highlights entries based on password quality.
 - [Disambiguator](https://github.com/drventure/Disambiguator) - Additional application matching rules for Auto-Type.
 - [PickCharsDeferred](https://github.com/xatupal/PickCharsDeferred) - Changes the behavior of the pick-characters Auto-Type placeholder.
 - [KeePassCommander](https://github.com/MircoBabin/KeePassCommander) - Named-pipe integration for external applications and scripts.
-- [KeePassPinEntry](https://github.com/djherbis/keepass-pinentry) - GPG pinentry integration for KeePass.
 - [SimpleDatabaseBackup](https://github.com/jnko/SimpleDatabaseBackup) - Automatic database backups with minimal configuration.
 - [KPEnhancedListView](https://github.com/betonme/kpenhancedlistview) - Enhanced KeePass entry list with inline editing.
 - [KeePassQuickUnlock](https://github.com/JanisEst/KeePassQuickUnlock) - Quick database re-opening with a partial password; review the security trade-offs before use.
@@ -314,7 +301,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePassPfpConverter](https://github.com/adrium/KeepassPfpConverter) - Imports and exports Pain-free Passwords backup files.
 - [Serpent Cipher](https://github.com/drizzt/KeePass-SerpentCipher) - Optional Serpent cipher for KeePass databases.
 - [Salsa Cipher](https://github.com/sbennett1990/KeePass-SalsaCipher) - Optional Salsa20 database cipher for KeePass.
-- [MultiCipher](https://github.com/titasraha/multicipher) - Experimental alternative database encryption scheme.
+- [MultiCipher](https://github.com/titasraha/multicipher) - Optional dual-cipher encryption plugin; databases require compatible implementations.
 - [GroupColumn](https://github.com/jnash67/KeePassGroupColumn) - Adds a group column to the entry list.
 - [ExtendSelection](https://github.com/georgoswonkos/ExtendSelectionPlugin) - Extends text selection to whole words.
 - [KeeResize](https://keepass.info/extensions/v2/keeresize/) - Makes additional KeePass dialogs resizable.
@@ -330,22 +317,19 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [AutoTypeShow](https://sourceforge.net/projects/autotypeshow/) - Displays the selected entry following Auto-Type.
 - [KeeUIExt](https://keepass.info/plugins.html#keeuiext) - Official plugin extending KeePass interface customization.
 - [DataBaseBackup](https://keepass.info/plugins.html#databasebackup) - Plugin for database backups; does not use the KeePass I/O infrastructure.
-- [KeePassSort](https://github.com/iGemini/KeePassSort) - Sorts entries in the database itself.
 - [HaveIBeenPwnedKeePassPlugin](https://github.com/kapsiR/HaveIBeenPwnedKeePassPlugin) - Checks passwords against the Have I Been Pwned service.
 - [EditEntryGroup](https://sourceforge.net/projects/editentrygroup/) - Adds a group selector to the entry editor.
 - [Password Counter](https://sourceforge.net/projects/keepasspasswordcounter/) - Identifies entries sharing a password.
-- [KeePassAutoUnlock](https://github.com/jeremy-bourgin/KeePassAutoUnlock) - Optional database opening at startup using Windows account protection; review the security implications.
-- [KeeSAPLogon](https://github.com/sb-sap/keesaplogon) - SAP logon integration; current compatibility not verified.
+- [KeePassAutoUnlock](https://github.com/jeremy-bourgin/KeePassAutoUnlock) - Opens a selected database at startup using Windows DPAPI-protected master key storage.
+- [KeeSAPLogon](https://sourceforge.net/projects/keesaplogon/) - SAP logon integration.
 - [SentenceToPassword](https://github.com/topaz1008/SentenceToPassword) - Generates a password from a memorable sentence.
 - [ToggleableTCATO](https://github.com/CarrieForle/ToggleableTCATOKeePass) - Toggles two-channel Auto-Type obfuscation.
 - [Token Engine Key Provider](https://github.com/digitronicnet/keepass-tokenengine-plugin) - Database key provider for digitronic Token Engine.
-- [Favicon Downloader](https://github.com/luckyrat/KeePass-Favicon-Downloader) - Downloads icons for website entries.
+- [Favicon Downloader](https://sourceforge.net/projects/keepass-favicon/) - Downloads icons for website entries.
 - [KeePassHIBP](https://github.com/JanisEst/KeePassHIBP) - Password breach checker integrated into entry and master-key dialogs; verify privacy behavior before use.
 - [MSDN/TechNet Key Importer](https://github.com/svickn/microsoft-key-importer-plugin) - Imports Microsoft license key export XML files.
 - [Vault3Importer](https://sourceforge.net/projects/kpvault3importer/) - Imports Vault3 XML data.
 - [KPSourceForgeUpdateChecker](https://sourceforge.net/projects/kpsfupdatechecker/) - Update-checking integration for KeePass plugins hosted on SourceForge.
-- [KeePass KdbpFile format](https://sourceforge.net/projects/kdbpfile/) - Imports and exports the KDBP file format.
-- [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Synchronization with alternative database formats.
 - [KPFieldsAdminConsole](https://sourceforge.net/projects/kpfieldsadminconsole/) - Statistics and bulk editing of entry fields.
 - [KeePassVeraCryptMount](https://github.com/F2NA50OC1/KeePassVeraCryptMount) - VeraCrypt volume mounting integration. ([alternative maintained fork](https://github.com/TheFreeman193/KeePassVeraCryptMount))
 - [KeeModifiedBy](https://keepass.info/plugins.html#keemodifiedby) - Records the operating system account and computer that edited an entry. (Official catalog; current compatibility not independently verified.)
@@ -354,17 +338,16 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [RDPPlugin](https://keepass.info/plugins.html#rdpplugin) - Remote Desktop Protocol integration. (Official catalog; current compatibility not independently verified.)
 - [QrCodeGenerator](https://keepass.info/plugins.html#qrcodegen) - Displays passwords as QR codes. (Official catalog; current compatibility not independently verified.)
 - [OtpKeyProv](https://keepass.info/plugins.html#otpkeyprov) - Database key provider based on OATH HOTP tokens. (Official catalog; current compatibility not independently verified.)
-- [WinKee](https://keepass.info/plugins.html#winkee) - Windows account-based database key provider; assess its security implications. (Official catalog; current compatibility not independently verified.)
+- [WinKee](https://keepass.info/plugins.html#winkee) - Automates database opening using Windows DPAPI-protected credentials.
 - [KdbxLite](https://keepass.info/plugins.html#kdbxlite) - Creates secondary KDBX files without entry attachments. (Official catalog; current compatibility not independently verified.)
 - [TheVaultExport](https://keepass.info/plugins.html#thevault) - Exports to The Vault CSV format. (Official catalog; current compatibility not independently verified.)
 - [KeeOldFormatExport](https://keepass.info/plugins.html#keeoldfmt) - Exports to older KeePass database formats. (Official catalog; current compatibility not independently verified.)
-- [SpmImport](https://keepass.info/plugins.html#spmimport) - Imports data from Steganos Password Manager 16. (Official catalog; current compatibility not independently verified.)
 - [iTanMaster](https://keepass.info/plugins.html#itanmaster) - Manages indexed transaction authentication numbers. (Official catalog; current compatibility not independently verified.)
 - [CodeWallet 3 Import](https://keepass.info/plugins.html#cw3import) - Imports CodeWallet 3 text exports. (Official catalog; current compatibility not independently verified.)
 - [CodeWallet 6 Konverter](https://keepass.info/plugins.html#cw6tocsv) - Converts CodeWallet 6 exports with support for group mapping. (Official catalog; current compatibility not independently verified.)
 - [eWallet Data Liberator](https://keepass.info/plugins.html#ewalletdatalib) - Migration utility for eWallet data. (Official catalog; current compatibility not independently verified.)
 - [OneTimeSecretShare](https://github.com/davidsiv/KeePass-OneTimeSecretShare) - Integrates with OneTime Secret for intentional sharing of selected secrets; review the service and its trust model.
-- [DoubleClueKeePassPlugin](https://github.com/HWS-DoubleClue/IAM-Password-Manager) - DoubleClue CloudSafe integration for database storage protected by MFA.
+- [DoubleClueKeePassPlugin](https://keepass.info/plugins.html#doubleclue) - Multi-factor authentication integration with DoubleClue.
 - [KeePassOpenId](https://github.com/khelmar/KeePassOpenId) - Associates entries with OpenID provider accounts.
 - [Pronounceable Password Generator](https://sourceforge.net/projects/pronouncepwgen/) - Optional generator for pronounceable passwords.
 - [TeamViewerAndAmmyy](https://github.com/EmilKmetski/KeePassTeamViewerAndAmmy) - Remote support application integration.
@@ -390,14 +373,10 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [Yandex Disk Sync](https://github.com/ezyuzin/keepass_yandexdiscsync) - Database synchronization with Yandex Disk.
 - [Hg.SecureShellSync](https://github.com/HgAlexx/Hg.SecureShellSync) - KeePass database synchronization over SFTP.
 - [KeeSetPriority](https://github.com/jalorodri/KeeSetPriority) - Configures KeePass process priority.
-- [KeeLink](https://github.com/andreacioni/KeeLink) - QR integration utility for Keepass2Android.
-- [KeePass Fidelity](https://github.com/helcel-net/keepass-fidelity) - Loyalty card and barcode integration for Keepass2Android.
 - [KeePKCS11](https://github.com/Uotan/KeePKCS11) - PKCS#11 key provider for KeePass with cryptographic token support.
-- [HIBPBloomFilter](https://github.com/mihaifm/HIBPBloomFilter) - Bloom-filter data generator for the HIBPOfflineCheck plugin.
 - [KeePass Diceware Generator](https://github.com/robinmalburn/keepass-diceware-generator) - Diceware password generator using EFF word lists.
 - [KeePassPasswordPractice](https://github.com/Shayan-To/KeePassPasswordPractice) - Practice entering a selected entry's password.
 - [Password Modified Column](https://github.com/andrew-schofield/keepass2-passwordmodifiedcolumn) - Adds a column for the password's last modification date.
-- [TEPlugin](https://github.com/adesso-as-a-service/TEPlugin) - Threshold-encryption plugin using smart cards and secret sharing.
 - [KeeDocker](https://github.com/moritonal/KeeDocker) - Plugin for launching Docker containers.
 - [KeePass Modern Dark Theme](https://github.com/kulmi84/KeePass-Modern-Dark-Theme) - Dark KeeTheme styles and monochrome icons.
 - [Pleasant KeePass Dark Mode](https://github.com/kulmi84/Pleasant-KeePass-Dark-Mode) - Dark theme for Pleasant KeePass.
@@ -406,17 +385,17 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [keepass-fido2](https://github.com/Helveg/keepass-fido2) - FIDO2 and Windows Hello database key provider.
 - [KeePassFont](https://github.com/gh-andre/KeePassFont) - Adjusts KeePass interface fonts.
 - [KeePassGroupViews](https://github.com/BlackF1re/KeePassGroupViews) - Per-group column layouts.
-- [KeePass for SiYuan](https://github.com/Zuoqiu-Yingyi/siyuan-plugin-keepass) - SiYuan plugin; repository is a read-only subtree of the upstream monorepo.
 - [KeePassRunAsPlugin](https://github.com/6cUbi57z/KeePassRunAsPlugin) - Legacy plugin for starting applications using selected credentials.
 - [RamzX Unlock](https://github.com/RamzXHQ/RamzX-Unlock) - Alpha Windows Hello integration for KeePass 2.60+.
 - [RamzX OTP](https://github.com/RamzXHQ/RamzX-OTP) - Alpha TOTP and HOTP plugin with QR import.
 - [KeeWeb plugins](https://github.com/keeweb/keeweb-plugins) - Upstream KeeWeb plugin and translation repository.
 - [KeeWeb Iconify](https://github.com/KeJunMao/keeweb-plugin-iconify) - Custom icons from Iconify for KeeWeb.
+- [KeePassPinEntry](https://github.com/djherbis/keepass-pinentry) - Experimental GPG pinentry integration for KeePass.
 
 ## Tools
 
 - [pass import](https://github.com/pass-extension/pass-import) - Extension for pass that imports data from existing password managers.
-- [KeePass2 to KeePassX Converter](https://github.com/dvorka/keepass2-to-keepassx) - Java tool for converting KeePass 2 databases to KeePassX databases.
+- [KeePass2 to KeePassX Converter](https://github.com/dvorka/keepass2-to-keepassx) - Java tool for converting KeePass 2 databases to legacy KeePassX format.
 - [enpass-to-keepass](https://github.com/jsphpl/enpass-to-keepass) - Tool for converting Enpass CSV exports for import into KeePass databases with KeePassXC.
 - [ulauncher-keepassxc](https://github.com/pbkhrv/ulauncher-keepassxc) - Ulauncher extension for quickly searching a KeePassXC database.
 - [git-credential-keepassxc](https://github.com/Frederick888/git-credential-keepassxc) - Git credential helper that uses KeePassXC as a credential store.
@@ -490,8 +469,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [kdbxParser](https://github.com/d-Rickyy-b/kdbxParser) - Command-line viewer for KDBX metadata.
 - [KeePass URL Overrides](https://github.com/kvaps/keepass-url-overrides) - Collection of KeePass 2 URL override scripts.
 - [lastpass2keepass](https://github.com/anirudhjoshi/lastpass2keepass) - Legacy utility for converting LastPass exports to KeePass XML.
-- [KeePassXC Flathub](https://github.com/flathub/org.keepassxc.KeePassXC) - Flatpak packaging for KeePassXC.
-- [KDBX Diff Analyzer](https://github.com/smolkapps/kdbx-diff) - Web-based tool for comparing and merging KDBX databases; assess deployment trust before uploading vaults.
+- [KDBX Diff Analyzer](https://github.com/smolkapps/kdbx-diff) - Self-hosted web utility for comparing and merging KDBX databases; use only a trusted local instance.
 - [salakala](https://github.com/auth70/salakala) - Application configuration utility with KeePass and other secret providers.
 - [SecretManagement.KeePass](https://github.com/JustinGrote/SecretManagement.KeePass) - Proof-of-concept KeePass extension for PowerShell SecretManagement.
 - [enpasstokeepass](https://github.com/joergschultzelutter/enpasstokeepass) - Imports Enpass JSON exports and attachments into KeePass.
@@ -544,6 +522,12 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [buttercup-to-keepassxc](https://github.com/kevinoliveira/buttercup-to-keepassxc) - Converts Buttercup exports to KeePassXC-compatible CSV.
 - [KPM2CSV](https://github.com/Th3Shadowbroker/KPM2CSV) - Converts Kaspersky Password Manager exports into CSV.
 - [KeePassToKaspersky](https://github.com/hyuse98/KeePassToKaspersky) - Converts KeePassXC CSV exports to the Kaspersky Password Manager format.
+- [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
+- [KeeLink](https://github.com/andreacioni/KeeLink) - Keepass2Android QR-based integration with an optional self-hosted web service.
+- [KeePass for SiYuan](https://github.com/Zuoqiu-Yingyi/siyuan-plugin-keepass) - SiYuan plugin; repository is a read-only subtree of the upstream monorepo.
+- [HIBPBloomFilter](https://github.com/mihaifm/HIBPBloomFilter) - Prebuilt Bloom-filter data for the HIBP Offline Check plugin.
+- [KeePassXC Flathub](https://github.com/flathub/org.keepassxc.KeePassXC) - Flatpak packaging for KeePassXC.
+- [Docker KeePassXC](https://github.com/linuxserver/docker-keepassxc) - Container image with a browser-accessible KeePassXC desktop.
 
 ## Security
 
