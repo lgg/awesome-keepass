@@ -26,7 +26,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 
 ### Cross-platform Clients
 
-- [KeePass](https://sourceforge.net/projects/keepass/) - Official KeePass client. ([source](https://github.com/dlech/KeePass2.x))
+- [KeePass](https://sourceforge.net/projects/keepass/) - Official KeePass client. ([unofficial source mirror](https://github.com/dlech/KeePass2.x))
 - [KeePassXC](https://keepassxc.org/) - Cross-platform community fork of KeePass. ([source](https://github.com/keepassxreboot/keepassxc))
 - [KeeWeb](https://keeweb.info/) - Free cross-platform password manager compatible with KeePass. ([source](https://github.com/keeweb/keeweb))
 - [AuthPass](https://github.com/authpass/authpass) - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
@@ -75,6 +75,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault))
 - [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission. ([website](https://kashpass.onekash.org))
 - [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed in the official downloads catalog; source repository not verified.
+- [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
 
 ### Browser Extensions
 
@@ -92,7 +93,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
 - [Bypass](https://github.com/yaroshevych/bypass) - Modern terminal secrets manager for KeePass KDBX 3.x and 4.x vaults on Linux and macOS.
 - [kpcli](http://kpcli.sourceforge.net/) - Command-line interface for KeePass 1.x and 2.x database files.
-- [WinPass](https://github.com/gkardava/WinPass) - KeePass password manager client for Windows Mobile.
 - [KeePassTouch](https://github.com/DannyGB/KeePassTouch) - Ubuntu Touch version of KeePass.
 - [passhole](https://github.com/Evidlo/passhole) - Command-line password manager inspired by pass.
 - [keepmenu](https://github.com/firecat53/keepmenu) - Dmenu, Rofi, and Wofi-style frontend for auto-type and managing KeePass databases.
@@ -100,6 +100,9 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [kdbxviewer](https://github.com/luelista/kdbxviewer) - Command-line tool for viewing KeePass 2 database files.
 - [KeePassHO](https://github.com/aimilin6688/KeePassHO) - KeePass client for HarmonyOS.
 - [kdbx](https://github.com/daxartio/kdbx) - Command-line client for KeePass databases.
+- [keydex](https://github.com/shikaan/keydex) - Terminal client for KeePass databases.
+- [keepass-mode](https://github.com/ifosch/keepass-mode) - Emacs mode for opening KeePass databases.
+- [Docker KeePassXC](https://github.com/linuxserver/docker-keepassxc) - Container image with a browser-accessible KeePassXC desktop.
 
 ## API Libraries
 
@@ -123,11 +126,15 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [File-KDBX-XS](https://github.com/chazmcgarvey/File-KDBX-XS) - Native performance extension for the Perl File::KDBX library.
 - [gokeepasslib](https://github.com/tobischo/gokeepasslib) - Go library for reading and writing KeePass 2 databases.
 - [kdbxtool](https://github.com/coreyleavitt/kdbxtool) - Typed Python library for reading and writing KDBX databases.
+- [KeePassPHP](https://github.com/shkdee/KeePassPHP) - PHP library for reading KDBX files.
+- [libkeepass (C++)](https://github.com/kindahl/libkeepass) - C++ library for importing and exporting KeePass databases.
+- [keepass-dotnet](https://github.com/pidamg/keepass-dotnet) - .NET library for reading and writing KDBX databases.
+- [PlgxUnpacker.NET](https://github.com/cristianst85/PlgxUnpacker.NET) - Library for unpacking KeePass plugin packages.
 
 ## Plugins
 
 - [KeeAnywhere](https://github.com/Kyrodan/KeeAnywhere) - KeePass plugin that provides access to cloud storage providers.
-- [KeePassHTTP](https://github.com/pfn/keepasshttp) - KeePass plugin for securely exposing password entries over HTTP.
+- [KeePassHTTP](https://github.com/pfn/keepasshttp) - KeePass plugin for browser integration over HTTP; review protocol and client trust assumptions.
 - [Keebuntu](https://github.com/dlech/Keebuntu) - KeePass 2.x plugins for Linux desktop integration.
 - [KeeAgent](https://github.com/dlech/KeeAgent) - KeePass 2.x plugin that lets other programs access SSH keys stored in a KeePass database.
 - [KeePassRPC](https://github.com/kee-org/keepassrpc) - KeePass plugin used by the Kee browser add-on to connect browsers to KeePass.
@@ -188,7 +195,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KPEnhancedEntryView](https://sourceforge.net/projects/kpenhentryview/) - Enhanced entry details panel with editable fields.
 - [IOProtocolExt](https://keepass.info/help/v2/ioconnect.html) - Official extension for SCP, SFTP and FTPS on Windows.
 - [KPUInput](https://keepass.info/help/kb/autotype_wayland.html) - Official Auto-Type plugin for Linux Wayland sessions.
-- [KeeAutoExec](https://keepass.info/plugins.html) - Official plugin for automatically opening additional databases (listed in the official plugin catalog).
+- [KeeAutoExec](https://keepass.info/plugins.html#keeautoexec) - Official plugin for automatically opening additional databases (listed in the official plugin catalog).
 - [KPFloatingPanel](https://github.com/mitchcapper/KPFloatingPanel) - Floating panel for quick access to KeePass entries.
 - [PatternPass](https://github.com/zedseven/PatternPass) - Stores and displays pattern-based passwords.
 - [SimpleSelectionExport](https://github.com/markjszy/SimpleSelectionExport) - Exports selected entries to a plain text file.
@@ -241,8 +248,12 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeeLocker](https://github.com/Gugli/KeeLocker) - BitLocker volume integration.
 - [NotesFontSelector](https://keepass.info/plugins.html#notesfontsel) - Customizes the entry notes font.
 - [NotesSearch](https://besch-it.com/keepass-notes-search-plugin-innerhalb-der-kommentare-suchen-search-within-notes-field/) - Searches within entry notes.
-- [AutoTypeCustomFieldPicker](https://github.com/berrnd/KeePassAutoTypeCustomFieldPicker) - Selects custom entry fields during Auto-Type.
 - [KeePassRest](https://www.smartftp.com/en-us/keepassrest) - REST interface for KeePass integration with SmartFTP.
+- [AutoTypeShow](https://sourceforge.net/projects/autotypeshow/) - Displays the selected entry following Auto-Type.
+- [KeeUIExt](https://keepass.info/plugins.html#keeuiext) - Official plugin extending KeePass interface customization.
+- [DataBaseBackup](https://keepass.info/plugins.html#databasebackup) - Plugin for database backups; does not use the KeePass I/O infrastructure.
+- [KeePassSort](https://github.com/iGemini/KeePassSort) - Sorts entries in the database itself.
+- [HaveIBeenPwnedKeePassPlugin](https://github.com/kapsiR/HaveIBeenPwnedKeePassPlugin) - Checks passwords against the Have I Been Pwned service.
 
 ## Tools
 
@@ -291,6 +302,12 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [kdbx-vault-sync](https://github.com/manuel-koch/kdbx-vault-sync) - Synchronizes KeePassXC vaults across macOS hosts using rsync.
 - [keepassxc-webdav-sync](https://github.com/mikap3/keepassxc-webdav-sync) - WebDAV synchronization integration for KeePassXC.
 - [KeePassPluginDevTools](https://github.com/dlech/KeePassPluginDevTools) - Helpers for unit testing KeePass plugins.
+- [PlgxUnpacker.Tools](https://github.com/cristianst85/PlgxUnpacker.Tools) - Tools for unpacking KeePass plugin packages.
+- [KeePassPluginVifHelper](https://github.com/zedseven/KeePassPluginVifHelper) - Creates and signs plugin version information files.
+- [go-keepass-diff](https://github.com/hoelzro/go-keepass-diff) - Go utility for comparing KeePass databases.
+- [PowerPass](https://github.com/chopinrlz/powerpass) - PowerShell secrets management with KeePass 2 integration on Windows.
+- [keepass-auth-source](https://github.com/fishbacon/keepass-auth-source) - Emacs auth-source integration for KeePass.
+- [vault-keepassxc-client](https://github.com/hansmi/vault-keepassxc-client) - Retrieves Ansible Vault passwords through KeePassXC integration.
 
 ## Security
 
