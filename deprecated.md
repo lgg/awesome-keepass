@@ -46,7 +46,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [RmvDup](https://keepass.info/plugins.html#:~:text=RmvDup) - Legacy duplicate entry and empty group cleanup for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
 - [KeePT](https://keepass.info/plugins.html#:~:text=KeePT) - Legacy GPG and WinPT integration for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
 - [PuttyAgent](https://keepass.info/plugins.html#:~:text=PuttyAgent) - Legacy SSH agent plugin for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
-- [KeePasser](https://keepass.info/plugins.html#:~:text=KeePasser) - URL-based Auto-Type for Internet Explorer and Maxthon 2. (Official catalog; current compatibility not independently verified.)
+- [KeePasser](https://keepass.info/plugins.html#keepasser) - URL-based Auto-Type for Internet Explorer and Maxthon 2. (Official catalog; current compatibility not independently verified.)
 - [Oubliette Import](https://keepass.info/plugins.html#:~:text=Oubliette%20Import) - Importer for Oubliette databases targeting KeePass 1.x. (Official catalog; current compatibility not independently verified.)
 - [eWallet Import](https://keepass.info/plugins.html#:~:text=eWallet%20Import) - Legacy eWallet text importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
 - [PwSafeDBImport](https://keepass.info/plugins.html#:~:text=PwSafeDBImport) - Legacy Password Safe database importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
@@ -55,7 +55,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [ZSafe Import](https://keepass.info/plugins.html#:~:text=ZSafe%20Import) - Legacy ZSafe importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
 - [KeePassIPhone](https://keepass.info/plugins.html#:~:text=KeePassIPhone) - Historical KDB-to-bookmarklet converter. (Official catalog; current compatibility not independently verified.)
 - [KeePass to Keyring](https://keepass.info/plugins.html#:~:text=KeePass%20to%20Keyring) - Legacy migration tools for Palm OS Keyring. (Official catalog; current compatibility not independently verified.)
-- [LoginCard Key Provider](https://keepass.info/plugins.html#:~:text=LoginCard%20Key%20Provider) - Historical RFID key provider whose website is linked through the Internet Archive. (Official catalog; current compatibility not independently verified.)
+- [LoginCard Key Provider](https://keepass.info/plugins.html#logincard) - Historical RFID key provider whose website is linked through the Internet Archive. (Official catalog; current compatibility not independently verified.)
 - [KPGoogleSync (original)](https://sourceforge.net/projects/kp-googlesync/) - Original Google Drive synchronization plugin; see the WalterPG fork.
 - [PasscommImport](https://github.com/CEPOCTb/passcmdimport) - Historical Password Commander CSV importer.
 - [Password Minder Import](https://sourceforge.net/projects/pwm2keypass/) - Historical Password Minder importer; last release activity in 2014.
