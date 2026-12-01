@@ -4,14 +4,15 @@ Source: [KeePass plugins and extensions](https://keepass.info/plugins.html), che
 
 Secondary cross-reference: [CennoxX/KeePass_plugins](https://github.com/CennoxX/KeePass_plugins) (186 structured records in the retrieved snapshot). Catalog links do not establish active maintenance, security, or compatibility.
 
-This is a working audit ledger, not a recommendation list or security audit. It reconciles the names in the top-level official index with README and deprecated.md, including known aliases and grouped entries. A pending row is not a verified project or an indication that it should be added. Each still needs its direct upstream URL, status and relevance checked. Some official index entries are groups rather than individual plugins; the index may change.
+This is a working audit ledger, not a recommendation list or security audit. It reconciles the names in the top-level official index with README and deprecated.md, including known aliases and grouped entries. A skipped row is not an endorsement or a claim that the project is discontinued. Each still needs its direct upstream URL, status and relevance checked. Some official index entries are groups rather than individual plugins; the index may change.
 
 ## Snapshot
 
 - Main list matches: 154.
 - Historical list matches: 30.
 - Other dispositions (groups or explicitly superseded/discontinued): 13.
-- Pending individual review: 4.
+- Skipped unavailable/unverifiable upstreams (maintainer decision): 4.
+- Pending top-level individual entries: 0.
 - Direct Google search result pages were inaccessible during this pass; web search and GitHub repository search were used instead.
 
 ## Backup
@@ -74,12 +75,12 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | KPFieldsAdminConsole | Main list ([upstream](https://sourceforge.net/projects/kpfieldsadminconsole/)). |
 | KPLauncher | Main list (official catalog entry; package/compatibility not independently tested). |
 | LockExtensions | Historical list (official catalog reference; package/compatibility not independently tested). |
-| MinLock | Pending: identified CodeProject upstream, but page timed out. |
+| MinLock | Skipped at maintainer request: CodeProject upstream timed out. |
 | NotesFontSelector | Main list |
 | NotesSearch | Main list |
 | On-Screen Keyboard | Historical list (official catalog reference; package/compatibility not independently tested). |
 | On-Screen Keyboard 2 | Main list (official catalog entry; package/compatibility not independently tested). |
-| Passphrase Generators | Category: Readable Passphrase Generator, KeePassDiceware, KeePassDPG, MarkTwain listed; Würfelware historical. Word Sequencer needs upstream check. |
+| Passphrase Generators | Category: Word Sequencer, Readable Passphrase Generator, KeePassDiceware, KeePassDPG and MarkTwain listed; Würfelware historical. |
 | PasswordChangeReminder | Main list |
 | Password Counter | Main list ([upstream](https://sourceforge.net/projects/keepasspasswordcounter/)). |
 | PatternPass | Main list |
@@ -98,7 +99,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | TeamViewerAndAmmyy | Main list ([upstream](https://github.com/EmilKmetski/KeePassTeamViewerAndAmmy)). |
 | Title Display | Main list |
 | TrayRecentFiles | Main list |
-| TrueCrypt/VeraCrypt Mount | Main list (KeePassVeraCryptMount, F2NA50OC1 fork); other variants not independently checked. |
+| TrueCrypt/VeraCrypt Mount | Main list (KeePassVeraCryptMount); discontinued TrueCrypt variants not promoted. |
 | TrueCrypt/VeraCrypt AutoDismount | Historical list ([reference](https://sourceforge.net/projects/tcad-kp2/)). |
 
 ## Automation
@@ -196,7 +197,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | Twofish Cipher | Main list ([upstream](https://gogogadgetscott.info/keepass/twofishcipher/)). |
 | Serpent Cipher | Main list |
 | Salsa Cipher | Main list |
-| GostPlugin | Pending: official index metadata points to Codeberg; direct retrieval restricted. Previous GitHub repository returned 404. |
+| GostPlugin | Skipped at maintainer request: Codeberg inaccessible; previous GitHub repository returned 404. |
 | MultiCipher | Main list |
 
 ## Import
@@ -212,7 +213,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | eWallet Data Liberator | Main list (official catalog entry; package/compatibility not independently tested). |
 | eWallet2KeePass | Main list ([upstream](https://github.com/ormico/ewallet2keepass)). |
 | KeePassBrowserImporter | Main list |
-| KeePassFirefoxImporter | Pending: author website inaccessible; modern Firefox CSV import already covered by other projects. |
+| KeePassFirefoxImporter | Skipped at maintainer request: author site inaccessible; native KeePass import available. |
 | MSDN/TechNet Key Importer | Main list ([upstream](https://github.com/svickn/microsoft-key-importer-plugin)). |
 | OnePIF | Main list |
 | OneVault | Main list |
@@ -228,9 +229,9 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | VaultSyncPlugin | Historical list (KeePass Vault Sync Plugin) |
 | XML Import | Historical list (official catalog reference; package/compatibility not independently tested). |
 | ZSafe Import | Historical list (official catalog reference; package/compatibility not independently tested). |
-| Convert to 1.x CSV | Category; individual converters still to screen. |
-| Convert to 1.x XML | Category; individual converters still to screen. |
-| Convert to 2.x XML or KDBX | Category; individual converters still to screen. |
+| Convert to 1.x CSV | Category: legacy scripts for the 1.x CSV format; the official import documentation covers current native equivalents. Old format-specific converters not promoted to the main list. |
+| Convert to 1.x XML | Category: legacy XML converters (Firefox and SplashID); current import documentation linked. Old format-specific converters not promoted to the main list. |
+| Convert to 2.x XML or KDBX | Category: both CSV2XML and CSV2KDBX added with original author discussion links. |
 | Favicon Downloader | Main list ([upstream](https://github.com/luckyrat/KeePass-Favicon-Downloader)). |
 | Yet Another Favicon Downloader | Main list |
 | KeePassFaviconExtractor | Main list |
@@ -245,13 +246,13 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | KeePassSubsetExport | Main list |
 | KeeOldFormatExport | Main list (official catalog entry; package/compatibility not independently tested). |
 | KdbxLite | Main list (official catalog entry; package/compatibility not independently tested). |
-| SecExchange | Pending: vendor downloads page reachable, but current KeePass plugin package not independently confirmed. |
+| SecExchange | Skipped at maintainer request: current plugin download could not be verified. |
 | Seclave Plugin | Main list ([upstream](https://github.com/seclave/seclave_keepassplugin)). |
 | SimpleSelectionExport | Main list |
 | TheVaultExport | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeePass to Keyring | Historical list (official catalog reference; package/compatibility not independently tested). |
 | KeePassIPhone | Historical list (official catalog reference; package/compatibility not independently tested). |
-| Convert to CSV | Category; individual converters still to screen. |
+| Convert to CSV | Category: all five listed utilities included (Proton Pass, Password Boss, Sydatec, KeePass XML to CSV, XSL stylesheet). |
 | KeePassPfpConverter | Main list |
 | KeeToReady | Historical list ([reference](https://github.com/mridentity/KeeToReady)). |
 | MSWifiPlugin | Main list |
