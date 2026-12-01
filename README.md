@@ -126,6 +126,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [chromeIPass](https://github.com/alan-null/chromeIPass) - Updated Chromium integration for KeePass using KeePassHTTP.
 - [Cycle Input Focus Plus](https://addons.mozilla.org/en-US/firefox/addon/cycle-input-focus-plus/) - Firefox shortcuts for moving between form fields during Auto-Type.
 - [Keywi](https://github.com/LEDfan/keywi) - Minimal Firefox integration with KeePassHTTP.
+- [Tusk](https://github.com/subdavis/Tusk) - KeePass-compatible browser extension, revived in 2024; latest tagged release verified as v2024.8.2, with repository activity in November 2026.
 
 ### Other Clients
 
