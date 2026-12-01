@@ -4,7 +4,7 @@ Source: [KeePass plugins and extensions](https://keepass.info/plugins.html), che
 
 Secondary cross-reference: [CennoxX/KeePass_plugins](https://github.com/CennoxX/KeePass_plugins) (186 structured records in the retrieved snapshot). Catalog links do not establish active maintenance, security, or compatibility.
 
-This is a working audit ledger, not a recommendation list or security audit. It reconciles the names in the top-level official index with README and deprecated.md, including known aliases and grouped entries. A skipped row is not an endorsement or a claim that the project is discontinued. Each still needs its direct upstream URL, status and relevance checked. Some official index entries are groups rather than individual plugins; the index may change.
+This is a working audit ledger, not a recommendation list or security audit. It reconciles the names in the top-level official index with README and deprecated.md, including known aliases and grouped entries. A skipped row is not an endorsement or a claim that the project is discontinued. The four skipped entries require no further work for this issue; the remaining catalog links do not establish current compatibility. Some official index entries are groups rather than individual plugins; the index may change.
 
 ## Snapshot
 
