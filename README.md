@@ -88,6 +88,8 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
 - [KeeForm](https://keeform.github.io/pages/) - Browser form-filling integration via KeePass URL overrides.
 - [URL in Title Bar](https://github.com/erichgoldman/add-url-to-window-title) - Browser extension adding the current URL to window titles for Auto-Type matching.
+- [chromeIPass](https://github.com/alan-null/chromeIPass) - Updated Chromium integration for KeePass using KeePassHTTP.
+- [Cycle Input Focus Plus](https://addons.mozilla.org/en-US/firefox/addon/cycle-input-focus-plus/) - Firefox shortcuts for moving between form fields during Auto-Type.
 
 ### Other Clients
 
@@ -135,7 +137,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 ## Plugins
 
 - [KeeAnywhere](https://github.com/Kyrodan/KeeAnywhere) - KeePass plugin that provides access to cloud storage providers.
-- [KeePassHTTP](https://github.com/pfn/keepasshttp) - KeePass plugin for browser integration over HTTP; review protocol and client trust assumptions.
+- [KeePassHTTP](https://github.com/alan-null/keepasshttp) - KeePass plugin for browser integration over HTTP; review protocol and client trust assumptions. ([original repository](https://github.com/pfn/keepasshttp))
 - [Keebuntu](https://github.com/dlech/Keebuntu) - KeePass 2.x plugins for Linux desktop integration.
 - [KeeAgent](https://github.com/dlech/KeeAgent) - KeePass 2.x plugin that lets other programs access SSH keys stored in a KeePass database.
 - [KeePassRPC](https://github.com/kee-org/keepassrpc) - KeePass plugin used by the Kee browser add-on to connect browsers to KeePass.
@@ -247,7 +249,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [TwoFactorQRCodeReader](https://sourceforge.net/projects/twofactorqrcodereader/) - Imports OTP parameters from QR codes.
 - [CheckPasswordBox](https://sourceforge.net/projects/checkpasswordbox/) - Helps avoid accidental Auto-Type into inappropriate fields.
 - [KeeLocker](https://github.com/Gugli/KeeLocker) - BitLocker volume integration.
-- [NotesFontSelector](https://keepass.info/plugins.html#notesfontsel) - Customizes the entry notes font.
+- [NotesFontSelector](https://github.com/Rookiestyle/NotesFontSelector) - Customizes the entry notes font.
 - [NotesSearch](https://besch-it.com/keepass-notes-search-plugin-innerhalb-der-kommentare-suchen-search-within-notes-field/) - Searches within entry notes.
 - [KeePassRest](https://www.smartftp.com/en-us/keepassrest) - REST interface for KeePass integration with SmartFTP.
 - [AutoTypeShow](https://sourceforge.net/projects/autotypeshow/) - Displays the selected entry following Auto-Type.
@@ -287,6 +289,25 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [CodeWallet 6 Konverter](https://keepass.info/plugins.html#:~:text=CodeWallet%206%20Konverter) - Converts CodeWallet 6 exports with support for group mapping. (Official catalog; current compatibility not independently verified.)
 - [eWallet Data Liberator](https://keepass.info/plugins.html#:~:text=eWallet%20Data%20Liberator) - Migration utility for eWallet data. (Official catalog; current compatibility not independently verified.)
 - [OneTimeSecretShare](https://github.com/davidsiv/KeePass-OneTimeSecretShare) - Integrates with OneTime Secret for intentional sharing of selected secrets; review the service and its trust model.
+- [DoubleClueKeePassPlugin](https://github.com/HWS-DoubleClue/IAM-Password-Manager) - DoubleClue CloudSafe integration for database storage protected by MFA.
+- [KeePassOpenId](https://github.com/khelmar/KeePassOpenId) - Associates entries with OpenID provider accounts.
+- [Pronounceable Password Generator](https://sourceforge.net/projects/pronouncepwgen/) - Optional generator for pronounceable passwords.
+- [TeamViewerAndAmmyy](https://github.com/EmilKmetski/KeePassTeamViewerAndAmmy) - Remote support application integration.
+- [Remote Desktop Manager Plugin](https://devolutions.net/integration-center/keepass/) - KeePass integration in Devolutions Remote Desktop Manager.
+- [KPSAPLaunch](https://github.com/arteeecz/KeePass-plugins) - SAP GUI and Business Client integration. ([maintained fork](https://github.com/abgunes/SAPAutoLogon))
+- [Multi Cert Key Provider](https://creativeit.eu/en/our-software/keepass-plugins/multi-cert-keyprovider-plugin/) - X.509 certificate-based database key provider for multiple users.
+- [RSA Cert Key Provider](https://creativeit.eu/en/our-software/keepass-plugins/rsa-cert-keyprovider-plugin/) - RSA certificate-based key provider.
+- [KeyManager](https://github.com/sbidy/KeePass-KeyManager) - Manages X.509 certificates for a shared database.
+- [KeePerso](https://www.buergerservice.org/aktuell/20210222keeperso/) - German electronic identity card integration.
+- [KeePassKeyServer](https://github.com/pletexier/KeePassKeyServer) - Remote database key provider; evaluate service dependency and trust.
+- [Twofish Cipher](https://gogogadgetscott.info/keepass/twofishcipher/) - Alternative Twofish cipher; consider compatibility with other clients.
+- [Seclave Plugin](https://github.com/seclave/seclave_keepassplugin) - Exports entries to Seclave password manager hardware.
+- [Readable Passphrase Generator](https://github.com/ligos/readablepassphrasegenerator) - Generates grammatical but nonsensical passphrases.
+- [KeePassDPG](https://github.com/quinterojose/KeePassDPG) - Configurable dictionary-based password generator.
+- [MarkTwain](https://github.com/tdriver/MarkTwain) - Word-based password generator.
+- [KeePass CertificateShortcutProvider](https://github.com/mlaily/KeePass-CertificateShortcutProvider) - Certificate-based alternative database unlocking.
+- [Nitrokey KeePass Plugin](https://github.com/Nitrokey/nitrokey-keepass-plugin) - Nitrokey integration for KeePass.
+- [KeeParanoia](https://sourceforge.net/projects/keeparanoia/) - Configures in-memory protection of KeePass fields.
 
 ## Tools
 
@@ -343,6 +364,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [vault-keepassxc-client](https://github.com/hansmi/vault-keepassxc-client) - Retrieves Ansible Vault passwords through KeePassXC integration.
 - [KPLauncher](https://keepass.info/plugins.html#:~:text=KPLauncher) - Official utility for launching KeePass using a selected CPU architecture. (Official catalog; current compatibility not independently verified.)
 - [eWallet2KeePass](https://github.com/ormico/ewallet2keepass) - Converts eWallet exports to KeePass XML.
+- [KRunner KeePassXC](https://github.com/naglfar/krunner-keepassxc) - KRunner integration for KeePassXC using Secret Service.
 
 ## Security
 
@@ -369,6 +391,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KDBX Compendium](https://sseemayer.github.io/kdbx-compendium/1-introduction/index.html) - Developer documentation and interoperability notes for KDBX.
 - [Plugin Integrity](https://keepass.info/integrity_etc.html) - Official checksums and signatures for KeePass extensions.
 - [KeePass Plugin Installation and Security](https://keepass.info/help/v2/plugins.html) - Official instructions for installing plugins and assessing their trust requirements.
+- [KeePass_plugins](https://github.com/CennoxX/KeePass_plugins) - Structured metadata and links for plugins listed in the official catalog.
 
 ### Docs and Articles RU
 
