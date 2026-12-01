@@ -8,7 +8,7 @@ Snapshot of [topic:keepass](https://github.com/topics/keepass), retrieved via Gi
 - Main catalog: 301
 - Historical catalog: 15
 - Archived and omitted: 27
-- Screened, omitted or deferred: 242
+- Screened, omitted or deferred: 241
 - Pending individual classification: 0
 
 ## Inventory
