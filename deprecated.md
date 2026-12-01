@@ -22,11 +22,16 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassHTTP Connector](https://github.com/smorks/keepasshttp-connector) - Deprecated browser extension for KeePassHTTP.
 - [KeePass Touch (archived repository)](https://github.com/Jellyfrog/KeePass-Touch) - Archived client source repository; this does not establish the status of the App Store app.
 - [WinPass](https://github.com/gkardava/WinPass) - Archived unofficial KeePass 2 desktop client.
+- [KeePassC](https://github.com/raymontag/keepassc) - Historical curses-based KeePass 1.x and KeePassX client.
+- [KeepassTransfer](https://github.com/Skycoder42/KeepassTransfer) - Archived browser integration utilities.
 
 ## API Libraries
 
 - [libkeepass](https://github.com/libkeepass/libkeepass) - Deprecated Python library for reading KeePass databases.
 - [keepassxc-client-library](https://github.com/Skycoder42/keepassxc-client-library) - Archived C++ client library for the KeePassXC browser API.
+- [python-keepass (legacy)](https://github.com/brettviren/python-keepass) - Historical Python library for KeePass 1.x and KeePassX.
+- [KeePassLib (legacy)](https://github.com/mykeepass/KeePassLib) - Historical KeePass file parser.
+- [rust-keepass](https://github.com/raymontag/rust-keepass) - Historical Rust library for KeePass databases.
 
 ## Plugins
 - [QuickSearch (original)](https://github.com/iamkarlson/keepass-quicksearch) - Archived predecessor of the maintained QuickSearch fork.
@@ -72,3 +77,6 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [keepassxc-pwned](https://github.com/purarue/keepassxc-pwned) - Archived password breach checking utility.
 - [pam-keepassxc](https://github.com/m00nwtchr/pam-keepassxc) - Archived PAM integration for KeePassXC.
 - [lastpass-to-keepass](https://github.com/tibdex/lastpass-to-keepass) - Archived LastPass CSV to KeePass XML converter.
+- [KeePassPluginsSourceCode](https://github.com/jmevel/KeePassPluginsSourceCode) - Archived plugin source extraction tool.
+- [kdbxpasswordpwned](https://github.com/fopina/kdbxpasswordpwned) - Archived password breach checking utility.
+- [python-keepassx](https://github.com/jamesls/python-keepassx) - Historical command-line client for KeePassX.
