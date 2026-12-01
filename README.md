@@ -1,5 +1,23 @@
 # Awesome KeePass Projects [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="Awesome KeePass Projects logo" width="200"/>
+</p>
+
+<p align="center">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-CC0%201.0-lightgrey" alt="License: CC0 1.0"/>
+  </a>
+  <a href="https://github.com/lgg/awesome-keepass/commits/main">
+    <img src="https://img.shields.io/github/last-commit/lgg/awesome-keepass" alt="Last Commit"/>
+  </a>
+  <a href="contributing.md">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"/>
+  </a>
+</p>
+
+> A curated list of KeePass clients, plugins, libraries, tools, security research, and documentation.
+
 KeePass is a password manager ecosystem built around encrypted local database files. This list curates clients, libraries, plugins, tools, security research, and documentation for KeePass-compatible projects.
 
 Projects are listed for discovery, not as security endorsements. Review source code, maintenance, and permissions before using real credentials. Import and export utilities may produce unencrypted files; handle them with care. Historical projects are listed in [deprecated.md](./deprecated.md).
