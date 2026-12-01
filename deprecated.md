@@ -30,6 +30,8 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [passifox](https://github.com/pfn/passifox) - Historical: Browser extension for filling forms from KeePass through KeePassHTTP.
 - [chromeIPass](https://github.com/alan-null/chromeIPass) - Historical: Updated Chromium integration for KeePass using KeePassHTTP.
 - [Keywi](https://github.com/LEDfan/keywi) - Historical: Minimal Firefox integration with KeePassHTTP.
+- [KeePassPHP UI](https://github.com/shkdee/KeePassPHP-UI) - Legacy server-side PHP interface, last repository update in 2018.
+- [gokpcli](https://github.com/Raggaer/gokpcli) - Legacy Go console client, last repository update in 2019.
 
 ## API Libraries
 
@@ -38,6 +40,8 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [python-keepass (legacy)](https://github.com/brettviren/python-keepass) - Historical Python library for KeePass 1.x and KeePassX.
 - [KeePassLib (legacy)](https://github.com/mykeepass/KeePassLib) - Historical KeePass file parser.
 - [rust-keepass](https://github.com/raymontag/rust-keepass) - Historical Rust library for KeePass databases.
+- [gkp](https://github.com/logic/gkp) - Historical Go implementation of the KeePassRPC protocol, last repository update in 2017.
+- [ModernKeePassLib](https://github.com/wismna/ModernKeePassLib) - Legacy .NET Standard 1.2 port of KeePassLib, last repository update in 2020.
 
 ## Plugins
 
@@ -81,6 +85,7 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePass KdbpFile format](https://sourceforge.net/projects/kdbpfile/) - Abandoned experimental KDBP import/export plugin; incompatible with KeePass 2.35 and later.
 - [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Historical alpha plugin for synchronizing non-KDBX formats; last project update in 2014.
 - [SpmImport](https://keepass.info/plugins.html#spmimport) - Discontinued Steganos Password Manager 16 importer; current KeePass has built-in CSV import.
+- [KeeYaOtp](https://github.com/norblik/KeeYaOtp) - Legacy Yandex one-time password generator, last repository update in 2020.
 
 ## Tools
 
