@@ -6,12 +6,12 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 
 ## Snapshot
 
-- Main list matches: 117.
-- Historical list matches: 6.
-- Other dispositions (groups or explicitly superseded/discontinued): 13.
-- Legacy catalog entries pending independent link/compatibility checks: 14.
-- Official downloadable packages pending direct link/compatibility checks: 12.
-- Pending individual review: 39.
+- Main list matches: 139.
+- Historical list matches: 22.
+- Other dispositions (groups or explicitly superseded/discontinued): 14.
+- Legacy catalog entries pending independent link/compatibility checks: 0.
+- Official downloadable packages pending direct link/compatibility checks: 0.
+- Pending individual review: 26.
 - Direct Google search result pages were inaccessible during this pass; web search and GitHub repository search were used instead.
 
 ## Backup
@@ -19,7 +19,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | Official index entry | Catalog status |
 | --- | --- |
 | Another Backup Plugin | Historical list ([upstream](https://abp-keepass.sourceforge.net/)). |
-| DB_Backup | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| DB_Backup | Historical list (official catalog reference; package/compatibility not independently tested). |
 | DataBaseBackup | Main list |
 | KPSimpleBackup | Main list |
 | SimpleDatabaseBackup | Main list |
@@ -54,11 +54,11 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | FluentTheme | Main list |
 | GlobalSearch | Main list |
 | GroupColumn | Main list |
-| iTanMaster | Pending individual upstream/status verification. |
+| iTanMaster | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeeAutoExec | Main list |
 | KeeLocker | Main list |
 | KeePassCPEO | Main list |
-| KeeModifiedBy | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| KeeModifiedBy | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeePassOpenId | Pending individual upstream/status verification. |
 | KeePassRDP | Main list |
 | KeePassTimestampChanger | Main list |
@@ -71,34 +71,34 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | KPEntryTemplates | Main list |
 | KPEnhancedListView | Main list |
 | KPEnhancedEntryView | Main list |
-| KPFieldsAdminConsole | Pending individual upstream/status verification. |
-| KPLauncher | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
-| LockExtensions | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| KPFieldsAdminConsole | Main list ([upstream](https://sourceforge.net/projects/kpfieldsadminconsole/)). |
+| KPLauncher | Main list (official catalog entry; package/compatibility not independently tested). |
+| LockExtensions | Historical list (official catalog reference; package/compatibility not independently tested). |
 | MinLock | Pending individual upstream/status verification. |
 | NotesFontSelector | Main list |
 | NotesSearch | Main list |
-| On-Screen Keyboard | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
-| On-Screen Keyboard 2 | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| On-Screen Keyboard | Historical list (official catalog reference; package/compatibility not independently tested). |
+| On-Screen Keyboard 2 | Main list (official catalog entry; package/compatibility not independently tested). |
 | Passphrase Generators | Category, not a single project; Diceware listed. |
 | PasswordChangeReminder | Main list |
 | Password Counter | Main list ([upstream](https://sourceforge.net/projects/keepasspasswordcounter/)). |
 | PatternPass | Main list |
 | PEDCalc | Main list |
 | Pronounceable Password Generator | Pending individual upstream/status verification. |
-| QualityColumn | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| QualityColumn | Main list (official catalog entry; package/compatibility not independently tested). |
 | QualityHighlighter | Main list |
 | QuickConnectPlugin | Main list |
 | QuickSearch | Main list (KeePass QuickSearch) |
-| RDPPlugin | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| RDPPlugin | Main list (official catalog entry; package/compatibility not independently tested). |
 | ReferenceCheck | Main list |
-| RmvDup | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| RmvDup | Historical list (official catalog reference; package/compatibility not independently tested). |
 | RuleBuilder | Main list |
 | SentenceToPassword | Main list ([upstream](https://github.com/topaz1008/SentenceToPassword)). |
 | StrengthReport | Historical list ([upstream](https://github.com/thelioncape/strengthreport)). |
 | TeamViewerAndAmmyy | Pending individual upstream/status verification. |
 | Title Display | Main list |
 | TrayRecentFiles | Main list |
-| TrueCrypt/VeraCrypt Mount | Pending individual upstream/status verification. |
+| TrueCrypt/VeraCrypt Mount | Main list (KeePassVeraCryptMount, F2NA50OC1 fork); other variants not independently checked. |
 | TrueCrypt/VeraCrypt AutoDismount | Pending individual upstream/status verification. |
 
 ## Automation
@@ -113,7 +113,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | --- | --- |
 | KeeForm | Main list |
 | Kee | Main list |
-| ChromeIPass | Pending individual upstream/status verification. |
+| ChromeIPass | Original ChromeIPass/PassIFox already listed as passifox; current fork still requires separate verification. |
 | KeePassFerry | Main list |
 | Passafari | Historical list |
 | KeePassHelper | Main list (KeePass/MacPass Helper) |
@@ -126,11 +126,11 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | Character Copy | Main list |
 | PickCharsPlus | Main list |
 | Password Change Assistant | Main list |
-| QrCodeGenerator | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| QrCodeGenerator | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeePassQRCodeView | Main list |
-| KeePT | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| KeePT | Historical list (official catalog reference; package/compatibility not independently tested). |
 | KeePassPinEntry | Main list |
-| PuttyAgent | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| PuttyAgent | Historical list (official catalog reference; package/compatibility not independently tested). |
 | KeeAgent | Main list |
 | KeePassHttp | Main list |
 | KeePassRest | Main list |
@@ -141,7 +141,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | KeeSAPLogon | Main list ([upstream](https://github.com/sb-sap/keesaplogon)). |
 | KPSAPLaunch | Pending individual upstream/status verification. |
 | SalesforcePlugin | Pending individual upstream/status verification. |
-| OneTimeSecretShare | Pending individual upstream/status verification. |
+| OneTimeSecretShare | Main list ([upstream](https://github.com/davidsiv/KeePass-OneTimeSecretShare)). |
 | Keebuntu | Main list |
 
 ## Auto-Type
@@ -158,13 +158,13 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | Cycle Input Focus Plus | Pending individual upstream/status verification. |
 | Disambiguator | Main list |
 | HotKeyEnabler | Main list |
-| KeePasser | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| KeePasser | Historical list (official catalog reference; package/compatibility not independently tested). |
 | KPUInput | Main list |
 | PickCharsDeferred | Main list |
 | TAN Placeholder | Pending individual upstream/status verification. |
 | TCATO Placeholder | Pending individual upstream/status verification. |
 | ToggleableTCATO | Main list ([upstream](https://github.com/CarrieForle/ToggleableTCATOKeePass)). |
-| URL in Title Bar | Pending individual upstream/status verification. |
+| URL in Title Bar | Main list ([upstream](https://github.com/erichgoldman/add-url-to-window-title)). |
 | WebAutoType | Main list |
 
 ## Cryptography and key providers
@@ -176,7 +176,7 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | RSA Cert Key Provider | Pending individual upstream/status verification. |
 | KeyManager | Pending individual upstream/status verification. |
 | Smart Certificate Key Provider | Main list |
-| OtpKeyProv | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| OtpKeyProv | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeeChallenge | Main list (KeeChallenge-Modern); original tracked in historical list. |
 | Key Xchanger | Pending individual upstream/status verification. |
 | KeePassQuickUnlock | Main list |
@@ -185,18 +185,18 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | WinHelloUnlock | Main list |
 | KeePassPasskeyKeyProvider | Main list |
 | KeePassProtectedKeyStore | Main list |
-| WinKee | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| WinKee | Main list (official catalog entry; package/compatibility not independently tested). |
 | KeePassAutoUnlock | Main list ([upstream](https://github.com/jeremy-bourgin/KeePassAutoUnlock)). |
 | KeePassRFID | Main list |
 | KeePerso | Pending individual upstream/status verification. |
 | KeePass2Trezor | Main list |
-| LoginCard Key Provider | Pending individual upstream/status verification. |
+| LoginCard Key Provider | Historical list (official catalog reference; package/compatibility not independently tested). |
 | Token Engine Key Provider | Main list ([upstream](https://github.com/digitronicnet/keepass-tokenengine-plugin)). |
 | KeePassKeyServer | Pending individual upstream/status verification. |
 | Twofish Cipher | Pending individual upstream/status verification. |
 | Serpent Cipher | Main list |
 | Salsa Cipher | Main list |
-| GostPlugin | Pending individual upstream/status verification. |
+| GostPlugin | Pending: original GitHub repository yaruson/GostPlugin returned 404; an old fork exists, but not verified as a suitable replacement. |
 | MultiCipher | Main list |
 
 ## Import
@@ -206,28 +206,28 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | 1P2KeePass | Main list |
 | AnyPassword Import | Official catalog says discontinued; native import available in KeePass 2.x. |
 | CardFileKPPlugin | Main list |
-| CodeWallet 3 Import | Pending individual upstream/status verification. |
-| CodeWallet 6 Konverter | Pending individual upstream/status verification. |
-| eWallet Import | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
-| eWallet Data Liberator | Pending individual upstream/status verification. |
-| eWallet2KeePass | Pending individual upstream/status verification. |
+| CodeWallet 3 Import | Main list (official catalog entry; package/compatibility not independently tested). |
+| CodeWallet 6 Konverter | Main list (official catalog entry; package/compatibility not independently tested). |
+| eWallet Import | Historical list (official catalog reference; package/compatibility not independently tested). |
+| eWallet Data Liberator | Main list (official catalog entry; package/compatibility not independently tested). |
+| eWallet2KeePass | Main list ([upstream](https://github.com/ormico/ewallet2keepass)). |
 | KeePassBrowserImporter | Main list |
 | KeePassFirefoxImporter | Pending individual upstream/status verification. |
 | MSDN/TechNet Key Importer | Main list ([upstream](https://github.com/svickn/microsoft-key-importer-plugin)). |
 | OnePIF | Main list |
 | OneVault | Main list |
-| Oubliette Import | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| Oubliette Import | Historical list (official catalog reference; package/compatibility not independently tested). |
 | PasscommImport | Pending individual upstream/status verification. |
 | Password Minder Import | Pending individual upstream/status verification. |
 | PINs Import | Superseded: native KeePass 2 import and VariousImport for 1.x. |
-| PwSafeDBImport | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
-| SafeInCloudImp | Pending individual upstream/status verification. SIC2KeePass is a different project; verify original separately. |
-| SpmImport | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
-| VariousImport | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| PwSafeDBImport | Historical list (official catalog reference; package/compatibility not independently tested). |
+| SafeInCloudImp | Main list (SIC2KeePass); upstream README identifies the distributed plugin as SafeInCloudImp.plgx. |
+| SpmImport | Main list (official catalog entry; package/compatibility not independently tested). |
+| VariousImport | Historical list (official catalog reference; package/compatibility not independently tested). |
 | Vault3Importer | Main list ([upstream](https://sourceforge.net/projects/kpvault3importer/)). |
 | VaultSyncPlugin | Historical list (KeePass Vault Sync Plugin) |
-| XML Import | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
-| ZSafe Import | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| XML Import | Historical list (official catalog reference; package/compatibility not independently tested). |
+| ZSafe Import | Historical list (official catalog reference; package/compatibility not independently tested). |
 | Convert to 1.x CSV | Category; individual converters still to screen. |
 | Convert to 1.x XML | Category; individual converters still to screen. |
 | Convert to 2.x XML or KDBX | Category; individual converters still to screen. |
@@ -243,14 +243,14 @@ This is a working audit ledger, not a recommendation list or security audit. It 
 | KeePassNewKeyExport | Main list |
 | PartialKeePassDatabaseExport | Historical list |
 | KeePassSubsetExport | Main list |
-| KeeOldFormatExport | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
-| KdbxLite | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
+| KeeOldFormatExport | Main list (official catalog entry; package/compatibility not independently tested). |
+| KdbxLite | Main list (official catalog entry; package/compatibility not independently tested). |
 | SecExchange | Pending individual upstream/status verification. |
 | Seclave Plugin | Pending individual upstream/status verification. |
 | SimpleSelectionExport | Main list |
-| TheVaultExport | Official catalog provides plugin and source packages; direct package link and current compatibility not independently verified. |
-| KeePass to Keyring | Pending individual upstream/status verification. |
-| KeePassIPhone | Legacy KeePass 1.x or obsolete browser integration; documented in the official index. Individual upstream/compatibility check outstanding; not promoted to main list. |
+| TheVaultExport | Main list (official catalog entry; package/compatibility not independently tested). |
+| KeePass to Keyring | Historical list (official catalog reference; package/compatibility not independently tested). |
+| KeePassIPhone | Historical list (official catalog reference; package/compatibility not independently tested). |
 | Convert to CSV | Category; individual converters still to screen. |
 | KeePassPfpConverter | Main list |
 | KeeToReady | Pending individual upstream/status verification. |
