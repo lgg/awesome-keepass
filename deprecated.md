@@ -36,6 +36,10 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 
 - [PartialKeePassDatabaseExport](https://github.com/heinrich-ulbricht/partial-keepass-database-export) - Archived plugin for exporting tagged entries to a separate database.
 - [AutoTypeCustomFieldPicker](https://github.com/berrnd/KeePassAutoTypeCustomFieldPicker) - Archived plugin; KeePass 2.35 and later provide equivalent PICKFIELD functionality.
+- [KeeChallenge (original)](https://github.com/brush701/keechallenge) - Original YubiKey key provider; see the newer KeeChallenge-Modern fork.
+- [ChromeKeePass](https://github.com/RoelVB/ChromeKeePass) - Archived browser integration.
+- [StrengthReport](https://github.com/thelioncape/strengthreport) - Historical password quality reporting plugin; KeePass includes a native quality report.
+- [Another Backup Plugin](https://abp-keepass.sourceforge.net/) - Backup plugin for KeePass 1.x.
 
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
