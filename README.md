@@ -38,6 +38,8 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [wxKeePass](https://github.com/ssrlive/wxKeePass) - Rust and wxWidgets KeePass database manager.
 - [Passlane](https://github.com/anssip/passlane) - KeePass-compatible password manager with OTP and hardware-key support.
 - [PineVault](https://github.com/caochuankuan/PineVault) - Offline-first password manager supporting KDBX import and export and WebDAV synchronization.
+- [KeyNest](https://github.com/MoshiNop/KeyNest) - Flutter password manager with native KDBX 3.1 and 4.x support.
+- [Keyrust](https://github.com/downlevel/keyrust) - Early-stage Rust and Tauri desktop client for KDBX; keep backups when evaluating it.
 
 ### Windows Clients
 
@@ -72,6 +74,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KyPass 4](http://www.kyuran.be/software/kypass/) - Closed-source password manager for iPhone and iPad.
 - [KeePass Touch](https://apps.apple.com/ru/app/keepass-touch/id966759076) - KeePass-compatible password manager for iPhone and iPad.
 - [OneKeePass](https://github.com/OneKeePass/mobile) - KeePass-compatible mobile password manager for iOS and Android.
+- [SwiftFastPass](https://github.com/HuChengzhen/SwiftFastPass) - Native iOS password manager using KeePassKit for KDBX support.
 
 ### Android Clients
 
@@ -83,6 +86,9 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission. ([website](https://kashpass.onekash.org))
 - [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed on Google Play and the official downloads page; public source repository not verified.
 - [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
+- [Vault](https://github.com/arsvechkarev/Vault) - Android password manager based on the KDBX format.
+- [Snaplock](https://github.com/erenmalkoc/snaplock-v2) - Android KDBX client with support for nested groups, attachments, key files and TOTP.
+- [PassVault](https://github.com/jksalcedo/PassVault) - Offline Android password manager with KeePass CSV and KDBX import.
 
 ### Browser Extensions
 
@@ -97,6 +103,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [URL in Title Bar](https://github.com/erichgoldman/add-url-to-window-title) - Browser extension adding the current URL to window titles for Auto-Type matching.
 - [chromeIPass](https://github.com/alan-null/chromeIPass) - Updated Chromium integration for KeePass using KeePassHTTP.
 - [Cycle Input Focus Plus](https://addons.mozilla.org/en-US/firefox/addon/cycle-input-focus-plus/) - Firefox shortcuts for moving between form fields during Auto-Type.
+- [Keywi](https://github.com/LEDfan/keywi) - Minimal Firefox integration with KeePassHTTP.
 
 ### Other Clients
 
@@ -119,6 +126,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [keepass-cli-rs](https://github.com/fuyu0425/keepass-cli-rs) - Rust command-line client with Emacs integration.
 - [kpxhs](https://github.com/akazukin5151/kpxhs) - Interactive terminal viewer for KeePass databases.
 - [pw](https://github.com/sschmid/pw-terminal-password-manager) - Fzf-based terminal password manager with KeePassXC integration.
+- [KDBXStudio](https://github.com/cumakurt/kdbxstudio) - Qt6 Linux client for KDBX 4 with KeePassXC-Browser integration.
 
 ## API Libraries
 
@@ -159,6 +167,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KeePassSharp](https://github.com/nanney54/KeePassSharp) - Experimental .NET implementation of the KDBX format.
 - [python-keepassxc-browser](https://github.com/hrehfeld/python-keepassxc-browser) - Python library for the KeePassXC browser API.
 - [KeePassJava2-REDUX](https://github.com/ng-23/KeePassJava2-REDUX) - Fork of KeePassJava2 focused on maintaining its core features.
+- [keepassxc-go](https://github.com/MarkusFreitag/keepassxc-go) - Go library and CLI for interacting with KeePassXC through its Unix socket.
 
 ## Plugins
 
@@ -384,7 +393,7 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [ykDroid](https://github.com/pp3345/ykDroid) - Android YubiKey challenge-response USB and NFC driver.
 - [K2AUSBKeyboard](https://github.com/whs/K2AUSBKeyboard) - USB keyboard plugin for Keepass2Android.
 - [keypaste](https://github.com/notinferred/keypaste) - Local KDBX-based secrets manager with configurable approval rules.
-- [KeePassDiff 2](https://github.com/tomlin7/keepassdiff2) - Desktop utility for comparing and merging KDBX databases.
+- [KeePassDiff 2](https://github.com/tomlin7/keepassdiff2) - Desktop utility for comparing and merging KDBX databases. ([original version](https://github.com/tomlin7/KeePassDiff))
 - [KeePass Plugin Boilerplate](https://github.com/zedseven/KeePass-Plugin-Boilerplate) - Starter project for KeePass plugin development.
 - [bcup2kdbx](https://github.com/dizitart/bcup2kdbx) - Converts Buttercup vaults to KDBX 4.
 - [firefox2keepass](https://github.com/calebe94/firefox2keepass) - Converts Firefox login exports into KeePass-compatible CSV.
@@ -419,11 +428,14 @@ Projects are listed for discovery, not as security endorsements. Import and expo
 - [KPass](https://github.com/Angoll/KPass) - Alfred workflow integrating with KeePassXC.
 - [ansible-keepass](https://github.com/Nekmo/ansible-keepass) - Ansible privilege escalation integration for KeePass.
 - [Bitwarden to KeePass (k3karthic)](https://github.com/k3karthic/bitwarden-to-keepass) - Converts Bitwarden exports to KeePass databases.
-- [Buttercup Importer](https://github.com/buttercup/buttercup-importer) - Migration library for importing third-party password vaults into Buttercup.
+- [Buttercup Importer](https://github.com/buttercup/buttercup-importer) - Library for importing KeePass XML exports into Buttercup; direct KDBX import was removed in version 3.
 - [kdbxParser](https://github.com/d-Rickyy-b/kdbxParser) - Command-line viewer for KDBX metadata.
 - [KeePass URL Overrides](https://github.com/kvaps/keepass-url-overrides) - Collection of KeePass 2 URL override scripts.
 - [lastpass2keepass](https://github.com/anirudhjoshi/lastpass2keepass) - Legacy utility for converting LastPass exports to KeePass XML.
 - [KeePassXC Flathub](https://github.com/flathub/org.keepassxc.KeePassXC) - Flatpak packaging for KeePassXC.
+- [KDBX Diff Analyzer](https://github.com/smolkapps/kdbx-diff) - Web-based tool for comparing and merging KDBX databases; assess deployment trust before uploading vaults.
+- [salakala](https://github.com/auth70/salakala) - Application configuration utility with KeePass and other secret providers.
+- [SecretManagement.KeePass](https://github.com/JustinGrote/SecretManagement.KeePass) - Proof-of-concept KeePass extension for PowerShell SecretManagement.
 
 ## Security
 
