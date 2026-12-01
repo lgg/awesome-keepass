@@ -25,6 +25,11 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeepassTransfer](https://github.com/Skycoder42/KeepassTransfer) - Archived browser integration utilities.
 - [KeePassDX-diceware](https://github.com/patarapolw/KeePassDX-diceware) - Historical KeePassDX fork with Diceware generation.
 - [simple-keepass-viewer](https://github.com/mschorsch/simple-keepass-viewer) - Historical browser-based KDBX viewer.
+- **BrowsePass** - Historical browser-based KeePass viewer; upstream repository unavailable.
+- [keepass-chrome](https://github.com/btd/keepass-chrome) - Historical: Proof-of-concept extension for loading KDBX files and managing passwords.
+- [passifox](https://github.com/pfn/passifox) - Historical: Browser extension for filling forms from KeePass through KeePassHTTP.
+- [chromeIPass](https://github.com/alan-null/chromeIPass) - Historical: Updated Chromium integration for KeePass using KeePassHTTP.
+- [Keywi](https://github.com/LEDfan/keywi) - Historical: Minimal Firefox integration with KeePassHTTP.
 
 ## API Libraries
 
@@ -35,11 +40,11 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [rust-keepass](https://github.com/raymontag/rust-keepass) - Historical Rust library for KeePass databases.
 
 ## Plugins
+
 - [QuickSearch (original)](https://github.com/iamkarlson/keepass-quicksearch) - Archived predecessor of the maintained QuickSearch fork.
 - [SftpSync (Shellster fork)](https://github.com/shellster/keepass-sftp-sync) - Archived SFTP synchronization plugin fork.
 - [KeePass Vault Sync Plugin](https://github.com/Orange-OpenSource/keepass-vault-sync-plugin) - Archived HashiCorp Vault synchronization plugin.
 - [KeeShare](https://github.com/hicknhack-software/KeeShare) - Archived KeePass password-sharing plugin.
-
 - [PartialKeePassDatabaseExport](https://github.com/heinrich-ulbricht/partial-keepass-database-export) - Archived plugin for exporting tagged entries to a separate database.
 - [AutoTypeCustomFieldPicker](https://github.com/berrnd/KeePassAutoTypeCustomFieldPicker) - Archived plugin; KeePass 2.35 and later provide equivalent PICKFIELD functionality.
 - [KeeChallenge (original)](https://github.com/brush701/keechallenge) - Original YubiKey key provider; see the newer KeeChallenge-Modern fork.
@@ -73,8 +78,12 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [TAN Placeholder](https://keepass.info/plugins.html#tanplh) - Historical placeholder extension; author website not independently verified.
 - [TCATO Placeholder](https://keepass.info/plugins.html#tcatoplh) - Historical extension for toggling two-channel Auto-Type obfuscation; author website not independently verified.
 - [KeePass2-TrayTOTP](https://github.com/craigtp/KeePass2-TrayTOTP) - Historical fork of Tray TOTP; see the current KeeTrayTOTP project.
+- [KeePass KdbpFile format](https://sourceforge.net/projects/kdbpfile/) - Abandoned experimental KDBP import/export plugin; incompatible with KeePass 2.35 and later.
+- [KeePass Sync Other Formats](https://sourceforge.net/projects/syncotherformat/) - Historical alpha plugin for synchronizing non-KDBX formats; last project update in 2014.
+- [SpmImport](https://keepass.info/plugins.html#spmimport) - Discontinued Steganos Password Manager 16 importer; current KeePass has built-in CSV import.
 
 ## Tools
+
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
 - [keepassxc-pwned](https://github.com/purarue/keepassxc-pwned) - Archived password breach checking utility.
 - [pam-keepassxc](https://github.com/m00nwtchr/pam-keepassxc) - Archived PAM integration for KeePassXC.
