@@ -33,7 +33,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePass Electron](https://github.com/IlyaPomaskin/KeePass-electron) - Desktop HTML5 client for KeePass 2 databases.
 - [OneKeePass](https://github.com/OneKeePass/desktop) - Secure password manager for macOS, Linux, and Windows.
 - [KeeStone](https://github.com/lyj404/keestone) - Cross-platform Flutter password manager supporting KDBX 3.x and 4.x, WebDAV sync, TOTP, and biometric unlock.
-- [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
 
 ### Windows Clients
 
@@ -56,7 +55,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust rewrite of keepass4web.
 - [BrowsePass](https://bitbucket.org/namn/browsepass/overview) - Web application for reading KDBX files.
 - [keepass-node](https://github.com/gesellix/keepass-node) - KeePass 2 editor for Node.js with a browser frontend.
-- [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization.
+- [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
 
 ### iOS Clients
 
@@ -87,6 +86,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 
 ### Other Clients
 
+- [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
 - [Bypass](https://github.com/yaroshevych/bypass) - Modern terminal secrets manager for KeePass KDBX 3.x and 4.x vaults on Linux and macOS.
 - [kpcli](http://kpcli.sourceforge.net/) - Command-line interface for KeePass 1.x and 2.x database files.
 - [WinPass](https://github.com/gkardava/WinPass) - KeePass password manager client for Windows Mobile.
