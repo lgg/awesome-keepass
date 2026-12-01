@@ -77,7 +77,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [MacPass](https://macpass.app/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/))
 - [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium))
 - [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox))
-- [KyPass Companion](https://kyuran.be/software/kypass4mac/) - Legacy closed-source macOS KeePass client; see KyPass 4 for the newer iOS and Apple silicon macOS app.
+- [KyPass Companion](https://apps.apple.com/us/app/kypass/id555293879?mt=12) - Legacy closed-source macOS KeePass client; see KyPass 4 for the newer iOS and Apple silicon macOS app.
 - [KeeForge](https://github.com/KeeForge/KeeForge) - Native iPhone, iPad and Mac client (public beta; KDBX 3.1 read-only, KDBX 4 read/write).
 - [Latchkee](https://github.com/ram-govi/latchkee) - Sandboxed macOS viewer for KDBX 4 with Touch ID unlocking.
 - [Kept](https://github.com/rbxrootx/kept) - Read-only native macOS viewer with TOTP and live reload.
@@ -100,7 +100,7 @@ See also KeeForge in [macOS Clients](#macos-clients), which supports iPhone and 
 
 - [Strongbox](https://apps.apple.com/app/strongbox-password-manager/id897283731) - Source-available commercial password manager for iOS with a free tier.
 - [KeePassium](https://apps.apple.com/app/keepassium-keepass-passwords/id1435127111) - Open-source commercial password manager for iOS with a free tier.
-- [KyPass 4](https://kyuran.be/software/kypass/) - Closed-source password manager for iPhone, iPad and Apple silicon Macs.
+- [KyPass 4](https://apps.apple.com/us/app/kypass-keepass-in-sync/id1258708743) - Closed-source password manager for iPhone, iPad and Apple silicon Macs.
 - [KeePass Touch](https://apps.apple.com/app/keepass-touch/id966759076) - KeePass-compatible password manager for iPhone and iPad.
 - [OneKeePass](https://github.com/OneKeePass/mobile) - KeePass-compatible mobile password manager for iOS and Android.
 - [SwiftFastPass](https://github.com/HuChengzhen/SwiftFastPass) - Native iOS password manager using KeePassKit for KDBX support.
