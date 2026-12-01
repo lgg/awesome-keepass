@@ -54,7 +54,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeeWeb](https://github.com/keeweb/keeweb) - Free cross-platform password manager compatible with KeePass.
 - [keepass4web-rs](https://github.com/lixmal/keepass4web-rs) - Rust rewrite of keepass4web.
 - [BrowsePass](https://bitbucket.org/namn/browsepass/overview) - Web application for reading KDBX files.
-- [keepass-node](https://github.com/gesellix/keepass-node) - KeePass 2 editor for Node.js with a browser frontend.
 - [Kee Vault](https://github.com/kee-org/keevault) - Web browser password manager that encrypts databases with the KeePass storage format before synchronization. ([Kee Vault 2](https://github.com/kee-org/keevault2))
 - [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
 - [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
@@ -186,6 +185,34 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [IOProtocolExt](https://keepass.info/help/v2/ioconnect.html) - Official extension for SCP, SFTP and FTPS on Windows.
 - [KPUInput](https://keepass.info/help/kb/autotype_wayland.html) - Official Auto-Type plugin for Linux Wayland sessions.
 - [KeeAutoExec](https://keepass.info/help/kb/trigger_examples.html) - Official plugin for automatically opening additional databases.
+- [KPFloatingPanel](https://github.com/mitchcapper/KPFloatingPanel) - Floating panel for quick access to KeePass entries.
+- [PatternPass](https://github.com/zedseven/PatternPass) - Stores and displays pattern-based passwords.
+- [SimpleSelectionExport](https://github.com/markjszy/SimpleSelectionExport) - Exports selected entries to a plain text file.
+- [KeePassFerry](https://github.com/KeePassFerry/KeePassFerry) - Browser integration for KeePass 2 on Windows using Native Messaging.
+- [Character Copy](https://github.com/SketchingDev/Character-Copy) - Copies selected characters from entry passwords.
+- [OneVault](https://github.com/juanii/OneVault) - Imports 1Password OPVault bundles.
+- [OnePIF](https://github.com/juanii/OnePIF) - Imports 1Password Interchange Format files.
+- [SmartcardEncryptedKeyFile](https://github.com/episource/Keepass-SmartcardEncryptedKeyFile) - Smart card support for encrypted KeePass key files.
+- [KeePassFaviconExtractor](https://github.com/zeynelozturk/KeepassFaviconExtractor) - Downloads website favicons for entries.
+- [KeeFetch](https://github.com/tzii/KeeFetch) - Favicon downloader for KeePass 2.
+- [B2Sync](https://github.com/zedseven/B2Sync) - Synchronizes databases with Backblaze B2 storage.
+- [KeePassTrayIconLockState](https://github.com/Aldaviva/KeePassTrayIconLockState) - Modern Windows tray icon reflecting database lock state.
+- [AutoTypeInputLanguage](https://github.com/NightDream2016/AutoTypeInputLanguage) - Switches the keyboard input language to English during Auto-Type.
+- [AutoTypeExclude](https://github.com/michue/AutoTypeExclude) - Excludes entries from Auto-Type using window matching.
+- [AutoTypeSplitter](https://github.com/xatupal/AutoTypeSplitter) - Splits Auto-Type sequences into separate parts.
+- [TrayRecentFiles](https://github.com/fdbeirao/KeePassTrayRecentFiles) - Lists recently opened files in the system tray menu.
+- [KeepLastEntry](https://github.com/ArtyoZ/KeepLastEntry) - Restores the last selected entry.
+- [KeeUnicodeURL](https://github.com/ArtyoZ/KeeUnicodeURL) - Displays Unicode representations of internationalized domain names.
+- [Title Display](https://github.com/apollo2k4/titledisplay) - Customizes the main window title.
+- [KeePassCPEO](https://github.com/quinterojose/KeePassCPEO) - Custom password expiration options.
+- [QualityHighlighter](https://github.com/sdrichter/QualityHighlighter) - Highlights entries based on password quality.
+- [Disambiguator](https://github.com/drventure/Disambiguator) - Additional application matching rules for Auto-Type.
+- [PickCharsDeferred](https://github.com/xatupal/PickCharsDeferred) - Changes the behavior of the pick-characters Auto-Type placeholder.
+- [KeePassCommander](https://github.com/MircoBabin/KeePassCommander) - Named-pipe integration for external applications and scripts.
+- [KeePassPinEntry](https://github.com/djherbis/keepass-pinentry) - GPG pinentry integration for KeePass.
+- [SimpleDatabaseBackup](https://github.com/jnko/SimpleDatabaseBackup) - Automatic database backups with minimal configuration.
+- [KPEnhancedListView](https://github.com/betonme/kpenhancedlistview) - Enhanced KeePass entry list with inline editing.
+- [KeePassQuickUnlock](https://github.com/JanisEst/KeePassQuickUnlock) - Quick database re-opening with a partial password; review the security trade-offs before use.
 
 ## Tools
 
