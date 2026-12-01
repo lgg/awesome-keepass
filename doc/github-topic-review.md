@@ -5,8 +5,8 @@ Snapshot of [topic:keepass](https://github.com/topics/keepass), retrieved via Gi
 ## Counts
 
 - Unique topic results: 584
-- Main catalog: 301
-- Historical catalog: 15
+- Main catalog: 302
+- Historical catalog: 14
 - Archived and omitted: 27
 - Screened, omitted or deferred: 241
 - Pending individual classification: 0
@@ -29,7 +29,7 @@ Snapshot of [topic:keepass](https://github.com/topics/keepass), retrieved via Gi
 | lgg/awesome-keepass | Screened / omitted or deferred | This catalog itself. |
 | navossoc/KeePass-Yet-Another-Favicon-Downloader | Listed | README repository link |
 | Rookiestyle/KeePassOTP | Listed | README repository link |
-| subdavis/Tusk | Historical | deprecated.md repository link |
+| subdavis/Tusk | Listed | README repository link; upstream revived in 2024. |
 | libkeepass/pykeepass | Listed | README repository link |
 | KeeTrayTOTP/KeeTrayTOTP | Listed | README repository link |
 | kee-org/browser-addon | Listed | README repository link |
