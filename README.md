@@ -83,8 +83,9 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [keepass-chrome](https://github.com/btd/keepass-chrome) - Proof-of-concept extension for loading KDBX files and managing passwords.
 - [passifox](https://github.com/pfn/passifox) - Browser extension for filling forms from KeePass through KeePassHTTP.
 - [QuickKee](https://chromewebstore.google.com/detail/quickkee/jngjnmfmodbiogpcadigjcflkbkhfnfb) - Chrome extension for local and cloud-hosted KDBX databases; source repository not verified.
-- [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC.
+- [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC, also known as KeePassHelper.
 - [qute-keepassxc](https://github.com/ususdei/qute-keepassxc) - Qutebrowser integration for KeePassXC.
+- [KeeForm](https://keeform.github.io/pages/) - Browser form-filling integration via KeePass URL overrides.
 
 ### Other Clients
 
@@ -120,6 +121,8 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [keepassxc-proxy-access](https://github.com/purejava/keepassxc-proxy-access) - Java library for KeePassXC proxy integration.
 - [gkpxc](https://github.com/xakep666/gkpxc) - Go client for KeePassXC browser integration.
 - [File-KDBX-XS](https://github.com/chazmcgarvey/File-KDBX-XS) - Native performance extension for the Perl File::KDBX library.
+- [gokeepasslib](https://github.com/tobischo/gokeepasslib) - Go library for reading and writing KeePass 2 databases.
+- [kdbxtool](https://github.com/coreyleavitt/kdbxtool) - Typed Python library for reading and writing KDBX databases.
 
 ## Plugins
 
@@ -185,7 +188,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KPEnhancedEntryView](https://sourceforge.net/projects/kpenhentryview/) - Enhanced entry details panel with editable fields.
 - [IOProtocolExt](https://keepass.info/help/v2/ioconnect.html) - Official extension for SCP, SFTP and FTPS on Windows.
 - [KPUInput](https://keepass.info/help/kb/autotype_wayland.html) - Official Auto-Type plugin for Linux Wayland sessions.
-- [KeeAutoExec](https://keepass.info/help/kb/trigger_examples.html) - Official plugin for automatically opening additional databases.
+- [KeeAutoExec](https://keepass.info/plugins.html) - Official plugin for automatically opening additional databases (listed in the official plugin catalog).
 - [KPFloatingPanel](https://github.com/mitchcapper/KPFloatingPanel) - Floating panel for quick access to KeePass entries.
 - [PatternPass](https://github.com/zedseven/PatternPass) - Stores and displays pattern-based passwords.
 - [SimpleSelectionExport](https://github.com/markjszy/SimpleSelectionExport) - Exports selected entries to a plain text file.
@@ -218,6 +221,28 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [PickCharsPlus](https://github.com/mar7t1n/KeePassPickCharsPlus) - Displays selected characters of entry fields.
 - [AutoTypeEnabledColumn](https://github.com/DanStevens/AutoTypeEnabledColumnKeePassPlugin) - Adds an entry column showing Auto-Type status.
 - [KeePass Catppuccin](https://github.com/sebimohr/keepass-catppuccin) - Catppuccin color theme for KeePass 2.
+- [ReferenceCheck](https://github.com/Rookiestyle/ReferenceCheck) - Displays field references and warns about deleting referenced entries.
+- [1P2KeePass](https://github.com/diimdeep/1P2KeePass) - Imports 1Password Interchange Format files.
+- [CardFileKPPlugin](https://github.com/antboy/CardFileKPPlugin) - Imports Microsoft Cardfile files.
+- [KeePassNewKeyExport](https://github.com/JanisEst/KeePassNewKeyExport) - Exports selected entries into a database with a different master key.
+- [MSWifiPlugin](https://github.com/elgesl/keepass-mswifiimport) - Imports Windows wireless network profiles for backup.
+- [KeePassPfpConverter](https://github.com/adrium/KeepassPfpConverter) - Imports and exports Pain-free Passwords backup files.
+- [Serpent Cipher](https://github.com/drizzt/KeePass-SerpentCipher) - Optional Serpent cipher for KeePass databases.
+- [Salsa Cipher](https://github.com/sbennett1990/KeePass-SalsaCipher) - Optional Salsa20 database cipher for KeePass.
+- [MultiCipher](https://github.com/titasraha/multicipher) - Experimental alternative database encryption scheme.
+- [GroupColumn](https://github.com/jnash67/KeePassGroupColumn) - Adds a group column to the entry list.
+- [ExtendSelection](https://github.com/georgoswonkos/ExtendSelectionPlugin) - Extends text selection to whole words.
+- [KeeResize](https://keepass.info/extensions/v2/keeresize/) - Makes additional KeePass dialogs resizable.
+- [AutoTypeSearch](https://sourceforge.net/p/autotypesearch/src/ci/main/tree/) - Searches entries for global Auto-Type.
+- [HotKeyEnabler](https://sourceforge.net/projects/hotkeyenabler/) - Configures entry-specific Auto-Type hotkeys.
+- [SftpSync](https://sourceforge.net/projects/keepass-sftp-sync/) - SFTP and SCP database access.
+- [TwoFactorQRCodeReader](https://sourceforge.net/projects/twofactorqrcodereader/) - Imports OTP parameters from QR codes.
+- [CheckPasswordBox](https://sourceforge.net/projects/checkpasswordbox/) - Helps avoid accidental Auto-Type into inappropriate fields.
+- [KeeLocker](https://github.com/Gugli/KeeLocker) - BitLocker volume integration.
+- [NotesFontSelector](https://keepass.info/plugins.html#notesfontsel) - Customizes the entry notes font.
+- [NotesSearch](https://besch-it.com/keepass-notes-search-plugin-innerhalb-der-kommentare-suchen-search-within-notes-field/) - Searches within entry notes.
+- [AutoTypeCustomFieldPicker](https://github.com/berrnd/KeePassAutoTypeCustomFieldPicker) - Selects custom entry fields during Auto-Type.
+- [KeePassRest](https://www.smartftp.com/en-us/keepassrest) - REST interface for KeePass integration with SmartFTP.
 
 ## Tools
 
@@ -265,6 +290,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [keepass-to-bitwarden-validator](https://github.com/bnutz/keepass-to-bitwarden-validator) - Checks completeness of KeePass to Bitwarden or Vaultwarden migrations.
 - [kdbx-vault-sync](https://github.com/manuel-koch/kdbx-vault-sync) - Synchronizes KeePassXC vaults across macOS hosts using rsync.
 - [keepassxc-webdav-sync](https://github.com/mikap3/keepassxc-webdav-sync) - WebDAV synchronization integration for KeePassXC.
+- [KeePassPluginDevTools](https://github.com/dlech/KeePassPluginDevTools) - Helpers for unit testing KeePass plugins.
 
 ## Security
 
@@ -272,7 +298,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [John the Ripper keepass2john](https://github.com/openwall/john/blob/bleeding-jumbo/src/keepass2john.c) - Tool for extracting KeePass database hashes for John the Ripper and Hashcat.
 - [KeeFarce](https://github.com/denandz/KeeFarce) - Tool for extracting passwords from KeePass 2.x databases directly from memory.
 - [KeeThief](https://github.com/GhostPack/KeeThief) - Tool for extracting KeePass 2.x key material from memory and enumerating KeePass trigger-system behavior.
-- [KeePassHax](https://github.com/HoLLy-HaCKeR/KeePassHax) - Tool for extracting master passwords from KeePass 2.x databases directly from memory.
+- [KeePassHax](https://github.com/HoLLy-HaCKeR/KeePassHax) - Historical security research project concerning KeePass process memory exposure.
 
 ## Docs and Articles
 
@@ -288,6 +314,9 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [How difficult to crack KeePass master password?](https://security.stackexchange.com/questions/8476/how-difficult-to-crack-keepass-master-password) - Discussion of KeePass master password brute-force resistance.
 - [KeePass Plugins and Extensions](https://keepass.info/plugins.html) - Official directory of KeePass extensions.
 - [CVE-2023-32784](https://nvd.nist.gov/vuln/detail/CVE-2023-32784) - Security advisory for a memory disclosure issue affecting KeePass before 2.54.
+- [KDBX Compendium](https://sseemayer.github.io/kdbx-compendium/1-introduction/index.html) - Developer documentation and interoperability notes for KDBX.
+- [Plugin Integrity](https://keepass.info/integrity_etc.html) - Official checksums and signatures for KeePass extensions.
+- [KeePass Plugin Installation and Security](https://keepass.info/help/v2/plugins.html) - Official instructions for installing plugins and assessing their trust requirements.
 
 ### Docs and Articles RU
 
