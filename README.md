@@ -91,7 +91,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeeWebX](https://github.com/gynet/keewebx) - Browser-based KDBX 4 client with offline support.
 - [KeePassNC](https://github.com/StudioCuda/KeePassNC) - Nextcloud integration for editing KDBX databases in the browser.
 - [KeePass Web](https://github.com/keepass-web/source-application) - Local browser-based KDBX client with its own cryptographic implementation.
-- [KeePassPHP UI](https://github.com/shkdee/KeePassPHP-UI) - Browser frontend for KeePassPHP; compatibility with current releases not verified.
 - [Keenext](https://github.com/keenext/keenext) - Early-stage Nextcloud extension for opening and editing KDBX databases in the browser.
 - [Tresor](https://github.com/techflow-it/tresor) - Single-file browser client implementing KDBX 3.1 and 4; independent cryptographic implementation not audited.
 
@@ -162,7 +161,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [keylane](https://github.com/alexpomsft/keylane) - Keyboard-oriented Linux/Wayland KDBX client.
 - [KeePassGo](https://github.com/techyang/KeePassGo) - Go and Qt implementation of KeePass.
 - [keetui (Go)](https://github.com/rmarchei/keetui) - Go terminal interface for KDBX databases.
-- [gokpcli](https://github.com/Raggaer/gokpcli) - Console client for navigating KDBX databases.
 - [KeePass Keyboard for Sailfish OS](https://github.com/solboki/keepass-kbd) - Keyboard layout integrating a local KeePass database.
 - [Passlane](https://github.com/Northern-Peaks-Development/passlane) - Command-line password manager and authenticator using KeePass databases.
 
@@ -206,8 +204,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [python-keepassxc-browser](https://github.com/hrehfeld/python-keepassxc-browser) - Python library for the KeePassXC browser API.
 - [KeePassJava2-REDUX](https://github.com/ng-23/KeePassJava2-REDUX) - Fork of KeePassJava2 focused on maintaining its core features.
 - [keepassxc-go](https://github.com/MarkusFreitag/keepassxc-go) - Go library and CLI for interacting with KeePassXC through its Unix socket.
-- [gkp](https://github.com/logic/gkp) - Go implementation of the KeePassRPC protocol.
-- [ModernKeePassLib](https://github.com/wismna/ModernKeePassLib) - .NET Standard port of KeePassLib.
 - [keepass_kpscript](https://github.com/Muriel-Salvan/keepass_kpscript) - Ruby interface to KeePass through KPScript.
 - [kdbx-core](https://github.com/BigToEstDev/kdbx-core) - Early-stage Rust KDBX 4 engine.
 - [keepass-core](https://github.com/Marmaladesoul/keepass-core) - Rust library for KDBX 3 and 4 round-trip operations and three-way merge.
@@ -261,7 +257,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [RSA Cert Key Provider](https://creativeit.eu/en/our-software/keepass-plugins/rsa-cert-keyprovider-plugin/) - RSA certificate-based key provider.
 - [KeyManager](https://github.com/sbidy/KeePass-KeyManager) - Manages X.509 certificates for a shared database.
 - [KeePerso](https://keepass.info/plugins.html#keeperso) - German electronic identity card integration.
-- [KeePassKeyServer](https://github.com/pletexier/KeePassKeyServer) - Remote database key provider; evaluate service dependency and trust.
 - [Twofish Cipher](https://gogogadgetscott.info/keepass/twofishcipher/) - Alternative Twofish cipher; consider compatibility with other clients.
 - [KeePass CertificateShortcutProvider](https://github.com/mlaily/KeePass-CertificateShortcutProvider) - Certificate-based alternative database unlocking.
 - [Nitrokey KeePass Plugin](https://github.com/Nitrokey/nitrokey-keepass-plugin) - Nitrokey integration for KeePass.
@@ -279,7 +274,6 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeeOtp2](https://github.com/tiuub/KeeOtp2) - One-time password interface compatible with KeePass built-in OTP support.
 - [TwoFactorQRCodeReader](https://sourceforge.net/projects/twofactorqrcodereader/) - Imports OTP parameters from QR codes.
 - [iTanMaster](https://keepass.info/plugins.html#itanmaster) - Manages indexed transaction authentication numbers.
-- [KeeYaOtp](https://github.com/norblik/KeeYaOtp) - Legacy Yandex one-time password generator.
 - [RamzX OTP](https://github.com/RamzXHQ/RamzX-OTP) - Alpha TOTP and HOTP plugin with QR import.
 
 ### Password Generation and Health
