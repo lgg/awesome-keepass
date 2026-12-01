@@ -56,6 +56,16 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePassIPhone](https://keepass.info/plugins.html#:~:text=KeePassIPhone) - Historical KDB-to-bookmarklet converter. (Official catalog; current compatibility not independently verified.)
 - [KeePass to Keyring](https://keepass.info/plugins.html#:~:text=KeePass%20to%20Keyring) - Legacy migration tools for Palm OS Keyring. (Official catalog; current compatibility not independently verified.)
 - [LoginCard Key Provider](https://keepass.info/plugins.html#:~:text=LoginCard%20Key%20Provider) - Historical RFID key provider whose website is linked through the Internet Archive. (Official catalog; current compatibility not independently verified.)
+- [KPGoogleSync (original)](https://sourceforge.net/projects/kp-googlesync/) - Original Google Drive synchronization plugin; see the WalterPG fork.
+- [PasscommImport](https://github.com/CEPOCTb/passcmdimport) - Historical Password Commander CSV importer.
+- [Password Minder Import](https://sourceforge.net/projects/pwm2keypass/) - Historical Password Minder importer; last release activity in 2014.
+- [KeeToReady](https://github.com/mridentity/KeeToReady) - Historical ReadySignOn import/export integration.
+- [SalesforcePlugin](https://sourceforge.net/projects/salesforce-keepass/) - Historical Salesforce integration; its URL-based credential transfer is not recommended.
+- [Key Xchanger](https://sourceforge.net/projects/kxch/) - Historical Bluetooth-based key provider.
+- [TrueCrypt/VeraCrypt AutoDismount](https://sourceforge.net/projects/tcad-kp2/) - Historical automatic TrueCrypt dismount plugin.
+- [Würfelware](https://github.com/heinrich-ulbricht/wuerfelware-passphrases-for-keepass) - Archived passphrase generator.
+- [TAN Placeholder](https://keepass.info/plugins.html#tanplh) - Historical placeholder extension; author website not independently verified.
+- [TCATO Placeholder](https://keepass.info/plugins.html#tcatoplh) - Historical extension for toggling two-channel Auto-Type obfuscation; author website not independently verified.
 
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
