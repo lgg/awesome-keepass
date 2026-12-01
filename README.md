@@ -45,8 +45,10 @@ Projects are listed for discovery, not as security endorsements. Review source c
 ### Cross-platform Clients
 
 - [KeePass](https://keepass.info/download.html) - Original KeePass client for Windows, also runs on Mono. ([SourceForge](https://sourceforge.net/projects/keepass/), [unofficial source mirror](https://github.com/dlech/KeePass2.x))
-- [KeePassXC](https://keepassxc.org/) - Cross-platform community fork of KeePass. ([source](https://github.com/keepassxreboot/keepassxc))
-- [KeeWeb](https://keeweb.info/) - Desktop and web password manager compatible with KeePass. ([source](https://github.com/keeweb/keeweb))
+- [KeePassXC](https://github.com/keepassxreboot/keepassxc) - Cross-platform community fork of KeePass. ([website](https://keepassxc.org/))
+- [KeeWeb](https://github.com/keeweb/keeweb) - Desktop and web password manager compatible with KeePass. ([website](https://keeweb.info/))
+- [KeePassium](https://github.com/keepassium/KeePassium) - Open-source commercial password manager for iOS and macOS with a free tier. ([website](https://keepassium.com/), [App Store](https://apps.apple.com/app/keepassium-keepass-passwords/id1435127111))
+- [Strongbox](https://github.com/strongbox-password-safe/Strongbox) - Source-available commercial password manager for iOS and macOS with a free tier. ([website](https://strongboxsafe.com/), [App Store](https://apps.apple.com/app/strongbox-password-manager/id897283731))
 - [AuthPass](https://github.com/authpass/authpass) - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
 - [KeePass Electron](https://github.com/IlyaPomaskin/KeePass-electron) - Desktop HTML5 client for KeePass 2 databases.
 - [OneKeePass](https://github.com/OneKeePass/desktop) - KeePass-compatible password manager for macOS, Linux, and Windows.
@@ -74,10 +76,10 @@ Projects are listed for discovery, not as security endorsements. Review source c
 
 ### macOS Clients
 
-- [MacPass](https://macpass.app/) - Native macOS KeePass client. ([source](https://github.com/MacPass/MacPass/))
-- [KeePassium](https://keepassium.com/) - Open-source commercial password manager for macOS with a free tier. ([source](https://github.com/keepassium/KeePassium))
-- [Strongbox](https://strongboxsafe.com/) - Source-available commercial password manager for macOS with a free tier. ([source](https://github.com/strongbox-password-safe/Strongbox))
-- [KyPass Companion](https://apps.apple.com/us/app/kypass/id555293879?mt=12) - Legacy closed-source macOS KeePass client; see KyPass 4 for the newer iOS and Apple silicon macOS app.
+See also KeePassium and Strongbox in [Cross-platform Clients](#cross-platform-clients).
+
+- [MacPass](https://github.com/MacPass/MacPass) - Native macOS KeePass client. ([website](https://macpass.app/))
+- [KyPass Companion](https://kyuran.be/software/kypass4mac/) - Legacy closed-source macOS KeePass client; see KyPass 4 for the newer iOS and Apple silicon macOS app. ([Mac App Store](https://apps.apple.com/us/app/kypass/id555293879?mt=12))
 - [KeeForge](https://github.com/KeeForge/KeeForge) - Native iPhone, iPad and Mac client (public beta; KDBX 3.1 read-only, KDBX 4 read/write).
 - [Latchkee](https://github.com/ram-govi/latchkee) - Sandboxed macOS viewer for KDBX 4 with Touch ID unlocking.
 - [Kept](https://github.com/rbxrootx/kept) - Read-only native macOS viewer with TOTP and live reload.
@@ -96,12 +98,10 @@ Projects are listed for discovery, not as security endorsements. Review source c
 
 ### iOS Clients
 
-See also KeeForge in [macOS Clients](#macos-clients), which supports iPhone and iPad.
+See also KeePassium and Strongbox in [Cross-platform Clients](#cross-platform-clients), and KeeForge in [macOS Clients](#macos-clients).
 
-- [Strongbox](https://apps.apple.com/app/strongbox-password-manager/id897283731) - Source-available commercial password manager for iOS with a free tier.
-- [KeePassium](https://apps.apple.com/app/keepassium-keepass-passwords/id1435127111) - Open-source commercial password manager for iOS with a free tier.
-- [KyPass 4](https://apps.apple.com/us/app/kypass-keepass-in-sync/id1258708743) - Closed-source password manager for iPhone, iPad and Apple silicon Macs.
-- [KeePass Touch](https://apps.apple.com/app/keepass-touch/id966759076) - KeePass-compatible password manager for iPhone and iPad.
+- [KyPass 4](https://kyuran.be/software/kypass/) - Closed-source password manager for iPhone, iPad and Apple silicon Macs. ([App Store](https://apps.apple.com/us/app/kypass-keepass-in-sync/id1258708743))
+- [KeePass Touch](https://apps.apple.com/app/keepass-touch/id966759076) - KeePass-compatible password manager for iPhone and iPad; current official public source repository not verified.
 - [OneKeePass](https://github.com/OneKeePass/mobile) - KeePass-compatible mobile password manager for iOS and Android.
 - [SwiftFastPass](https://github.com/HuChengzhen/SwiftFastPass) - Native iOS password manager using KeePassKit for KDBX support.
 - [SaveKey](https://github.com/Solo-in-Code/SaveKey-for-Iphone) - Native iPhone client for opening and editing existing KDBX files.
@@ -111,11 +111,11 @@ See also KeeForge in [macOS Clients](#macos-clients), which supports iPhone and 
 
 See also OneKeePass in [iOS Clients](#ios-clients) and KeeStone in [Cross-platform Clients](#cross-platform-clients), both of which support Android.
 
-- [Keepass2Android](https://play.google.com/store/apps/details?id=keepass2android.keepass2android) - Password manager app for Android. ([source](https://github.com/PhilippC/keepass2android))
-- [KeePassDroid](https://play.google.com/store/apps/details?id=com.android.keepass) - KeePass implementation for Android. ([source](https://github.com/bpellin/keepassdroid))
-- [KeePassDX](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free) - KeePass password manager for Android. ([source](https://github.com/Kunzisoft/KeePassDX))
+- [Keepass2Android](https://github.com/PhilippC/keepass2android) - Password manager app for Android. ([Google Play](https://play.google.com/store/apps/details?id=keepass2android.keepass2android))
+- [KeePassDroid](https://github.com/bpellin/keepassdroid) - KeePass implementation for Android. ([Google Play](https://play.google.com/store/apps/details?id=com.android.keepass))
+- [KeePassDX](https://github.com/Kunzisoft/KeePassDX) - KeePass password manager for Android. ([Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free))
 - [TinyKeePass](https://github.com/sorz/TinyKeePass) - Simple read-only KeePass Android app written in Java and Kotlin.
-- [KeePassVault](https://f-droid.org/packages/com.ivanovsky.passnotes/) - KeePass password manager for Android. ([source](https://github.com/aivanovski/keepassvault))
+- [KeePassVault](https://github.com/aivanovski/keepassvault) - KeePass password manager for Android. ([F-Droid](https://f-droid.org/packages/com.ivanovsky.passnotes/))
 - [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission.
 - [JKeePass](https://play.google.com/store/apps/details?id=org.j_keepass) - Android KeePass client listed on Google Play and the official downloads page; public source repository not verified.
 - [KeepassA](https://github.com/AriaLyy/KeepassA) - Android client based on the KeePass database format.
@@ -131,7 +131,7 @@ See also OneKeePass in [iOS Clients](#ios-clients) and KeeStone in [Cross-platfo
 - [KeePassXC-Browser](https://github.com/keepassxreboot/keepassxc-browser) - Browser extension for using KeePassXC with Chrome and Firefox.
 - [QuickKee](https://github.com/LotemAm/quickkee) - Chrome MV3 extension for local and cloud-hosted KDBX databases. ([Chrome Web Store](https://chromewebstore.google.com/detail/quickkee/jngjnmfmodbiogpcadigjcflkbkhfnfb))
 - [KeePass/MacPass Helper](https://github.com/belaviyo/keepass-macpass-helper) - Browser integration for KeePass, MacPass, and KeePassXC, also known as KeePassHelper.
-- [KeeForm](https://keeform.org/) - Browser form-filling integration via KeePass URL overrides.
+- [KeeForm](https://github.com/keeform/keeform) - Browser form-filling integration via KeePass URL overrides. ([website](https://keeform.github.io/pages/))
 - [URL in Title Bar](https://github.com/erichgoldman/add-url-to-window-title) - Browser extension adding the current URL to window titles for Auto-Type matching.
 - [Cycle Input Focus Plus](https://addons.mozilla.org/en-US/firefox/addon/cycle-input-focus-plus/) - Firefox shortcuts for moving between form fields during Auto-Type.
 - [Tusk](https://github.com/subdavis/Tusk) - KeePass-compatible browser extension for direct KDBX access.
@@ -140,7 +140,7 @@ See also OneKeePass in [iOS Clients](#ios-clients) and KeeStone in [Cross-platfo
 
 ### Other Clients
 
-- [GNOME Secrets](https://apps.gnome.org/en/Secrets/) - GNOME password manager for Linux using KeePass databases.
+- [GNOME Secrets](https://gitlab.gnome.org/World/secrets) - GNOME password manager for Linux using KeePass databases. ([website](https://apps.gnome.org/en/Secrets/))
 - [Bypass](https://github.com/yaroshevych/bypass) - Modern terminal secrets manager for KeePass KDBX 3.x and 4.x vaults on Linux and macOS.
 - [kpcli](https://kpcli.sourceforge.io/) - Command-line interface for KeePass 1.x and 2.x database files.
 - [KeePassTouch](https://github.com/DannyGB/KeePassTouch) - KeePass client for Ubuntu Touch.

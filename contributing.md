@@ -10,7 +10,8 @@ Thanks for helping improve Awesome KeePass Projects.
 - Use the format `- [Name](URL) - Description.`.
 - Start descriptions with an uppercase character and end them with a period.
 - Keep descriptions factual and concise. Avoid marketing copy.
-- Use inline source links when the primary URL is not the source repository: `([source](URL))`.
+- Prefer the official GitHub source repository as the primary link when available. Otherwise, use the canonical upstream repository on another forge or the official project website, then an official app store listing if necessary.
+- Optional secondary links may point to official websites or app stores. Do not substitute an unofficial mirror or an unrelated or obsolete fork for the actual upstream. Clearly label historical source links.
 - Keep entries in the most specific existing section.
 
 ## Pull Requests
