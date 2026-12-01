@@ -119,6 +119,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [kprpc](https://github.com/kee-org/kprpc) - JavaScript implementation of a KeePassRPC server.
 - [keepassxc-proxy-access](https://github.com/purejava/keepassxc-proxy-access) - Java library for KeePassXC proxy integration.
 - [gkpxc](https://github.com/xakep666/gkpxc) - Go client for KeePassXC browser integration.
+- [File-KDBX-XS](https://github.com/chazmcgarvey/File-KDBX-XS) - Native performance extension for the Perl File::KDBX library.
 
 ## Plugins
 
@@ -213,6 +214,10 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [SimpleDatabaseBackup](https://github.com/jnko/SimpleDatabaseBackup) - Automatic database backups with minimal configuration.
 - [KPEnhancedListView](https://github.com/betonme/kpenhancedlistview) - Enhanced KeePass entry list with inline editing.
 - [KeePassQuickUnlock](https://github.com/JanisEst/KeePassQuickUnlock) - Quick database re-opening with a partial password; review the security trade-offs before use.
+- [AppIdLinker](https://github.com/zedseven/AppIdLinker) - Adds Android application IDs to entries to improve mobile entry matching.
+- [PickCharsPlus](https://github.com/mar7t1n/KeePassPickCharsPlus) - Displays selected characters of entry fields.
+- [AutoTypeEnabledColumn](https://github.com/DanStevens/AutoTypeEnabledColumnKeePassPlugin) - Adds an entry column showing Auto-Type status.
+- [KeePass Catppuccin](https://github.com/sebimohr/keepass-catppuccin) - Catppuccin color theme for KeePass 2.
 
 ## Tools
 
@@ -252,6 +257,14 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [ykDroid](https://github.com/pp3345/ykDroid) - Android YubiKey challenge-response USB and NFC driver.
 - [K2AUSBKeyboard](https://github.com/whs/K2AUSBKeyboard) - USB keyboard plugin for Keepass2Android.
 - [keypaste](https://github.com/notinferred/keypaste) - Local KDBX-based secrets manager with configurable approval rules.
+- [KeePassDiff 2](https://github.com/tomlin7/keepassdiff2) - Desktop utility for comparing and merging KDBX databases.
+- [KeePass Plugin Boilerplate](https://github.com/zedseven/KeePass-Plugin-Boilerplate) - Starter project for KeePass plugin development.
+- [bcup2kdbx](https://github.com/dizitart/bcup2kdbx) - Converts Buttercup vaults to KDBX 4.
+- [firefox2keepass](https://github.com/calebe94/firefox2keepass) - Converts Firefox login exports into KeePass-compatible CSV.
+- [keyring-to-kdbx](https://github.com/McCio/keyring-to-kdbx) - Migrates system keyring credentials into KDBX.
+- [keepass-to-bitwarden-validator](https://github.com/bnutz/keepass-to-bitwarden-validator) - Checks completeness of KeePass to Bitwarden or Vaultwarden migrations.
+- [kdbx-vault-sync](https://github.com/manuel-koch/kdbx-vault-sync) - Synchronizes KeePassXC vaults across macOS hosts using rsync.
+- [keepassxc-webdav-sync](https://github.com/mikap3/keepassxc-webdav-sync) - WebDAV synchronization integration for KeePassXC.
 
 ## Security
 
