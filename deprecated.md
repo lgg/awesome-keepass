@@ -40,6 +40,22 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [ChromeKeePass](https://github.com/RoelVB/ChromeKeePass) - Archived browser integration.
 - [StrengthReport](https://github.com/thelioncape/strengthreport) - Historical password quality reporting plugin; KeePass includes a native quality report.
 - [Another Backup Plugin](https://abp-keepass.sourceforge.net/) - Backup plugin for KeePass 1.x.
+- [DB_Backup](https://keepass.info/plugins.html#:~:text=DB_Backup) - Backup plugin targeting KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [LockExtensions](https://keepass.info/plugins.html#:~:text=LockExtensions) - Additional locking triggers for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [On-Screen Keyboard](https://keepass.info/plugins.html#:~:text=On-Screen%20Keyboard) - On-screen keyboard for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [RmvDup](https://keepass.info/plugins.html#:~:text=RmvDup) - Legacy duplicate entry and empty group cleanup for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [KeePT](https://keepass.info/plugins.html#:~:text=KeePT) - Legacy GPG and WinPT integration for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [PuttyAgent](https://keepass.info/plugins.html#:~:text=PuttyAgent) - Legacy SSH agent plugin for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [KeePasser](https://keepass.info/plugins.html#:~:text=KeePasser) - URL-based Auto-Type for Internet Explorer and Maxthon 2. (Official catalog; current compatibility not independently verified.)
+- [Oubliette Import](https://keepass.info/plugins.html#:~:text=Oubliette%20Import) - Importer for Oubliette databases targeting KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [eWallet Import](https://keepass.info/plugins.html#:~:text=eWallet%20Import) - Legacy eWallet text importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [PwSafeDBImport](https://keepass.info/plugins.html#:~:text=PwSafeDBImport) - Legacy Password Safe database importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [VariousImport](https://keepass.info/plugins.html#:~:text=VariousImport) - Multiple legacy import formats for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [XML Import](https://keepass.info/plugins.html#:~:text=XML%20Import) - Legacy KeePass 1.x XML import extension. (Official catalog; current compatibility not independently verified.)
+- [ZSafe Import](https://keepass.info/plugins.html#:~:text=ZSafe%20Import) - Legacy ZSafe importer for KeePass 1.x. (Official catalog; current compatibility not independently verified.)
+- [KeePassIPhone](https://keepass.info/plugins.html#:~:text=KeePassIPhone) - Historical KDB-to-bookmarklet converter. (Official catalog; current compatibility not independently verified.)
+- [KeePass to Keyring](https://keepass.info/plugins.html#:~:text=KeePass%20to%20Keyring) - Legacy migration tools for Palm OS Keyring. (Official catalog; current compatibility not independently verified.)
+- [LoginCard Key Provider](https://keepass.info/plugins.html#:~:text=LoginCard%20Key%20Provider) - Historical RFID key provider whose website is linked through the Internet Archive. (Official catalog; current compatibility not independently verified.)
 
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
