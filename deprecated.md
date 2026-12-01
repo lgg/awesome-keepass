@@ -33,6 +33,8 @@ Projects listed here are archived, discontinued, deprecated, or otherwise no lon
 - [KeePass Vault Sync Plugin](https://github.com/Orange-OpenSource/keepass-vault-sync-plugin) - Archived HashiCorp Vault synchronization plugin.
 - [KeeShare](https://github.com/hicknhack-software/KeeShare) - Archived KeePass password-sharing plugin.
 
+- [PartialKeePassDatabaseExport](https://github.com/heinrich-ulbricht/partial-keepass-database-export) - Archived plugin for exporting tagged entries to a separate database.
+
 ## Tools
 - [rofi-keepassxc](https://github.com/wzykubek/rofi-keepassxc) - Archived Rofi and Dmenu frontend for KeePassXC.
 - [keepassxc-pwned](https://github.com/purarue/keepassxc-pwned) - Archived password breach checking utility.
