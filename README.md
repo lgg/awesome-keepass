@@ -81,6 +81,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KDBX Vault](https://github.com/BigToEstDev/kdbx-vault) - Early-stage Android and desktop client using the kdbx-core engine.
 - [KeeRust](https://github.com/luotyzl/KeeRust) - Tauri and Rust rewrite of the KeeWeb desktop application.
 - [Vaulty](https://github.com/jolovicdev/vaulty) - Offline Windows and Linux client for KDBX 3.1 and 4.
+- [OpenVireo](https://github.com/openvireo/openvireo) - KeePassXC fork for Windows, macOS and Linux that works on local KDBX files, with optional end-to-end encrypted account sync. ([website](https://openvireo.com/), [App Store](https://apps.apple.com/app/id6832415350), [browser extension](https://github.com/openvireo/openvireo-browser))
 
 ### Windows Clients
 
