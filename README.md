@@ -134,6 +134,7 @@ See also OneKeePass in [iOS Clients](#ios-clients) and KeeStone in [Cross-platfo
 - [Keepass2Android](https://github.com/PhilippC/keepass2android) - Password manager app for Android. ([Google Play](https://play.google.com/store/apps/details?id=keepass2android.keepass2android))
 - [KeePassDroid](https://github.com/bpellin/keepassdroid) - KeePass implementation for Android. ([Google Play](https://play.google.com/store/apps/details?id=com.android.keepass))
 - [KeePassDX](https://github.com/Kunzisoft/KeePassDX) - KeePass password manager for Android. ([Google Play](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free))
+- [KeePassGo](https://github.com/Al3x1n0/KeePassGo) - KeePass password manager developed in Flutter for Android and iOS ([Google Play](https://play.google.com/store/apps/details?id=io.github.al3x1n0.keepassmobile))
 - [TinyKeePass](https://github.com/sorz/TinyKeePass) - Simple read-only KeePass Android app written in Java and Kotlin.
 - [KeePassVault](https://github.com/aivanovski/keepassvault) - KeePass password manager for Android. ([F-Droid](https://f-droid.org/packages/com.ivanovsky.passnotes/))
 - [KashPass](https://github.com/OneKashLabs/KashPass) - Offline Android KeePass client supporting KDBX 4/4.1, biometric unlock, entry editing and Android Storage Access Framework. No INTERNET permission.
