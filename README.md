@@ -631,6 +631,7 @@ For the Java library and command-line utility keepassmerge, see [Database Compar
 
 - [KeePass Help Center](https://keepass.info/help/base/index.html) - Official KeePass documentation and tutorials.
 - [KeePass Edition Comparison](https://keepass.info/compare.html) - Official feature and format comparison of KeePass 1.x and 2.x.
+- [KeePass vs KeePassXC](https://www.pwdfortress.com/en/blog/keepass-vs-keepassxc-2026) - Comparison of KeePass 2 and KeePassXC covering security model, plugins, platforms, and database compatibility.
 - [KDBX 4](https://keepass.info/help/kb/kdbx_4.html) - Official documentation for the KDBX 4 file format.
 - [Reverse Engineered KeePass (KDBX 3) File Format](./doc/kdbx_format.html) - Reverse-engineered documentation for the KDBX 3 file format.
 - [Reading a KeePass 2 file with Go](https://www.sysorchestra.com/reading-a-keepass-file-from-go/) - Historical article about parsing KeePass 2 database files with Go. ([local notes](./doc/reading-keepass-2-with-go.md))
