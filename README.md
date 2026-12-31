@@ -66,6 +66,7 @@ Projects are listed for discovery, not as security endorsements. Review source c
 - [KeePass](https://keepass.info/download.html) - Original KeePass client for Windows, also runs on Mono. ([SourceForge](https://sourceforge.net/projects/keepass/), [unofficial source mirror](https://github.com/dlech/KeePass2.x))
 - [KeePassXC](https://github.com/keepassxreboot/keepassxc) - Cross-platform community fork of KeePass. ([website](https://keepassxc.org/))
 - [KeeWeb](https://github.com/keeweb/keeweb) - Desktop and web password manager compatible with KeePass. ([website](https://keeweb.info/))
+- [KeeWeb Next](https://github.com/yanqingwang/keeweb-next) - Early-stage community-maintained KeeWeb continuation with KDBX support, KeePassXC-Browser native messaging integration, passkey registration and sign-in support, and macOS/Tauri desktop builds.
 - [KeePassium](https://github.com/keepassium/KeePassium) - Open-source commercial password manager for iOS and macOS with a free tier. ([website](https://keepassium.com/), [App Store](https://apps.apple.com/app/keepassium-keepass-passwords/id1435127111))
 - [Strongbox](https://github.com/strongbox-password-safe/Strongbox) - Source-available commercial password manager for iOS and macOS with a free tier. ([website](https://strongboxsafe.com/), [App Store](https://apps.apple.com/app/strongbox-password-manager/id897283731))
 - [AuthPass](https://github.com/authpass/authpass) - Password manager based on Flutter for all platforms with KeePass 2.x compatibility.
